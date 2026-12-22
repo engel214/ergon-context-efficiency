@@ -88,8 +88,12 @@ Use ERGON as a deterministic pre-retrieval step, not as a model router or agent 
 
 CI checks the original 18-case and expanded 32-case fixtures against the committed byte snapshots, ignoring environment-dependent timing. Changes to expected outputs require an explicit reviewed baseline update and a documented reason. See [maintenance policy](docs/MAINTENANCE.md) and [benchmark methodology](docs/BENCHMARK.md).
 
+## v0.5.0: optional exact context-token budget
+
+Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the selected record array's token budget while retaining required IDs atomically. Runtime stays standard-library-only; the adapter is optional, and it does not count billing or entire prompts. CI also runs on manual dispatch and a staggered daily schedule.
+
 ## Status
 
-Public standalone project v0.4.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.5.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
