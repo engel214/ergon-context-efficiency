@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-22
+
+- Inverted lexical index with identical legacy ordering, optional explicit BM25-primary ranking, seven new tests.
+- Evaluation against an external corpus (BEIR SciFact, 5,183 records, 809 positive-labeled train and 300 test queries) with SQLite baseline; reports aggregate metrics, limitations and licensed dataset origin without redistributing content.
+- 71 local regression tests; previous byte fixtures unchanged. Published independent-corpus evidence is internally executed, not an independent third-party review.
+
 ## 0.3.0 — 2026-12-22
 
 - Combined mandatory bundle + lexical retrieval with explicit partial-budget and missing-required statuses.
