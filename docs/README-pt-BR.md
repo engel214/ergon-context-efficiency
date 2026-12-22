@@ -1,0 +1,12 @@
+# ERGON Context Efficiency
+
+Selecionador determinístico de registros locais para sistemas de IA e programação. Recupera registros intactos, com proveniência SHA-256 e limite explícito de bytes. Não usa modelos, não lê histórico ou configurações automaticamente, não envolve cobranças.
+
+```sh
+python3 -m ergon_context examples/records.jsonl --id backup
+python3 -m ergon_context examples/records.jsonl --query 'sqlite rollback' --top-k 1
+python3 -m unittest discover -s tests -v
+python3 benchmarks/run.py
+```
+
+Benchmark sintético desta edição: 18/18 registros esperados, 11.718 → 1.334 tokens de contexto selecionado (88,62%) versus referência hipotética de transmissão integral. Não prova economia de cotas comerciais, melhora de raciocínio ou precisão universal. Orçamento em bytes refere-se ao array JSON selecionado. Conteúdo recuperado é dado não confiável. Consulte o README principal e SECURITY.md.

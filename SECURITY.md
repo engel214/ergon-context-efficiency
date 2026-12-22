@@ -1,0 +1,3 @@
+# Security model
+
+No runtime network, model calls, subprocess invocation, credential stores or automatic directory traversal. Only the explicitly selected regular JSONL file is read. Bounds and strict schema constrain input. Content is JSON-escaped and never evaluated. Hashes are unkeyed digests, not signatures. This is not an authorization boundary, injection detector, secret redactor, DLP system or malware scanner. Callers must treat retrieved content as untrusted data and ensure confidentiality and permission before sending it to a model. Lexical selection can miss conflicting evidence. Keep credentials out of fixtures and public issues. Report security issues privately to a maintainer contact once available; do not post sensitive reproductions.

@@ -1,0 +1,3 @@
+{"id":"backup","text":"Backups should be tested by restoring a sample into a temporary directory before relying on recovery.","source":"Synthetic example"}
+{"id":"database","text":"SQLite transactions make a related group of changes atomic; rollback discards uncommitted changes.","source":"Synthetic example"}
+{"id":"privacy","text":"Secrets and private conversation data should not be exported to unapproved services.","source":"Synthetic example"}
