@@ -30,3 +30,6 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 
 ## Versão 0.5.0
 [Adaptador opcional de orçamento real de tokens por array](TOKEN-BUDGET.md) com contador explícito e seleção obrigatória preservada. Não estima cobrança, não muda modelos, não faz chamadas de rede por padrão. CI diária e manual.
+
+## Versão 0.6.0
+Auditoria de leitura POSIX estável, raiz confiável opcional, validação da completude declarada de bundles, IDs obrigatórios independentes opcionais, preservação dos estados opcionais e limite cumulativo de contagem. Limites de termos/postings, testes macOS e verificação de pacote/versão. Nenhuma autenticação é inferida de hashes autocertificados, nem economia de cotas. [Método, regressões e limites](AUDIT-0.6.md).

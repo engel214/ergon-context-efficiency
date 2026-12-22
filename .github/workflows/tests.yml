@@ -2,6 +2,7 @@ name: Offline regression and retrieval benchmark
 on:
   push:
     branches: [main]
+    tags: ['v*']
   pull_request:
   workflow_dispatch:
   schedule:
@@ -13,12 +14,16 @@ concurrency:
   cancel-in-progress: true
 jobs:
   test:
-    runs-on: ubuntu-24.04
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 5
     strategy:
       fail-fast: false
       matrix:
+        os: [ubuntu-24.04]
         python: ['3.10', '3.12']
+        include:
+          - os: macos-15
+            python: '3.12'
     steps:
       - name: Checkout exact revision
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
@@ -56,4 +61,35 @@ jobs:
           assert result['status'] == 'selected'
           assert [r['id'] for r in result['records']] == ['backup','privacy']
           assert all(verify_record(r) for r in result['records'])
+          PY
+      - name: Check bounded synthetic resource fixture
+        run: python3 -B benchmarks/resource_envelope.py --target-bytes 32768 --profile mixed
+
+
+  package:
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: '3.12'
+      - name: Build and install wheel (build-only dependency; no runtime dependencies)
+        run: |
+          python3 -m pip wheel --disable-pip-version-check --no-deps --wheel-dir "$RUNNER_TEMP/ergon-wheel" .
+          python3 -m pip install --disable-pip-version-check --no-deps --no-index "$RUNNER_TEMP"/ergon-wheel/*.whl
+          cd "$RUNNER_TEMP"
+          python3 -B - <<'PY'
+          import importlib.metadata as metadata
+          import subprocess
+          import sys
+          import ergon_context
+          version = metadata.version("ergon-context-efficiency")
+          assert version == ergon_context.__version__
+          assert subprocess.check_output([sys.executable, "-m", "ergon_context", "--version"], text=True).strip() == version
+          assert subprocess.check_output(["ergon-context", "--version"], text=True).strip() == version
+          assert metadata.requires("ergon-context-efficiency") in (None, [])
           PY

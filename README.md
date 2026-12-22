@@ -58,7 +58,7 @@ Eighteen synthetic requests (nine by exact ID, nine lexical) against nine fixed 
 
 See the [actual benchmark against SQLite FTS5/BM25 and documented comparison with Haystack, LLMLingua and LangChain](docs/COMPARISON.md). On 32 synthetic cases across 24 records, default ERGON and SQLite achieved equal aggregate recall (98.08%), precision (73.08%), and selected context (4,263 vs 61,312 tokens, −93.05%). Minimum query coverage 0.5 improved precision (92.31%) and abstained on all six negative cases, with recall falling to 86.54%. That trade-off is **explicit and opt-in**. ERGON does not claim superiority to SQLite or general reasoning quality. The original 18-query fixture remains unchanged.
 
-**New:** repeated `--id` selects a required, atomic bundle. Missing or oversized bundles abstain completely. `verify_record` checks record integrity; `--min-coverage` configures lexical matching. See [comparison and examples](docs/COMPARISON.md). The standard-library core stays offline. 44 local tests passed; CI workflow is provided to reproduce core and byte benchmark tests.
+**New:** repeated `--id` selects a required, atomic bundle. Missing or oversized bundles abstain completely. `verify_record` checks record integrity; `--min-coverage` configures lexical matching. See [comparison and examples](docs/COMPARISON.md). The standard-library core stays offline. At v0.2.0, 44 local tests passed; the CI workflow is provided to reproduce core and byte benchmark tests.
 
 ## v0.3.0: mandatory context plus optional retrieval
 
@@ -92,8 +92,12 @@ CI checks the original 18-case and expanded 32-case fixtures against the committ
 
 Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the selected record array's token budget while retaining required IDs atomically. Runtime stays standard-library-only; the adapter is optional, and it does not count billing or entire prompts. CI also runs on manual dispatch and a staggered daily schedule.
 
+## v0.6.0: audited file and token contracts
+
+Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root` option to confine descriptor-based reads beneath a caller-selected trusted directory. All corpus reads require POSIX secure-open capabilities and single-link regular files. The in-memory `Index` remains portable. The token adapter validates declared required IDs, exact byte accounting and source metadata, accepts independently supplied `expected_required_ids`, preserves optional-match evidence, and bounds cumulative tokenizer input. These checks do not authenticate untrusted envelope claims. Explicit term/posting limits and a [synthetic resource runner](docs/AUDIT-0.6.md) constrain scaling risks without promising a hard RAM ceiling. See [security model](SECURITY.md) and [token contract](docs/TOKEN-BUDGET.md).
+
 ## Status
 
-Public standalone project v0.5.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.6.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).

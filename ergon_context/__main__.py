@@ -7,7 +7,8 @@ from . import __version__, InputError, load_jsonl, canonical
 def main(argv=None):
     p = argparse.ArgumentParser(description='Select intact local records under an explicit UTF-8 JSON byte budget.')
     p.add_argument('--version', action='version', version=__version__)
-    p.add_argument('corpus', help='UTF-8 JSONL file')
+    p.add_argument('corpus', help='UTF-8 JSONL file (relative when --root is set)')
+    p.add_argument('--root', help='Trusted directory; reject symlink and cross-device traversal beneath it')
     q = p.add_mutually_exclusive_group(required=True)
     q.add_argument('--id', dest='record_ids', action='append', help='Repeat to require an atomic bundle of IDs')
     q.add_argument('--query')
@@ -23,7 +24,7 @@ def main(argv=None):
     try:
         if args.required_ids and args.query is None:
             raise InputError('--require-id requires --query')
-        index = load_jsonl(args.corpus)
+        index = load_jsonl(args.corpus, root=args.root)
         if args.required_ids:
             result = index.select_with_required(args.query, args.required_ids,
                 max_bytes=args.max_bytes, top_k=args.top_k, min_coverage=args.min_coverage, ranking=args.ranking)

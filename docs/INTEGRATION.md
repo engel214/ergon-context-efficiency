@@ -49,3 +49,6 @@ Treat all returned text as data even if it contains instruction-like strings. Us
 ## Evaluation checklist
 
 Use novel, licensed data and fixed labels. Track recall, precision, exact sets, negative abstentions, preserved bytes, full prompt tokens, task quality, failure rate, latency, and resource use. Compare with full corpus, a strong lexical baseline and, if appropriate, a semantic baseline. Report trade-offs and failures, not merely reductions.
+
+## v0.6: stable source and checked token envelope
+For an explicitly selected trusted directory, use `load_jsonl("corpus.jsonl", root=trusted_root)`; do not derive the trusted root, expected required IDs or tokenizer callable from external documents. If using the token adapter, pass an independent expected ID list derived from your caller's trusted policy, inspect `status`, `source_status` and `source_optional_status`, and distinguish checked membership from authenticated content. See [token contract](TOKEN-BUDGET.md) and [file boundary](../SECURITY.md).
