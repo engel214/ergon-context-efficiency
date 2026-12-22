@@ -1,10 +1,23 @@
 # ERGON Context Efficiency
 
+![ERGON — select, verify, budget](docs/assets/ergon-banner.svg)
+
+[![Offline CI](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml/badge.svg)](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml) · **Python 3.10+** · **MIT** · **No runtime dependencies** · [Português](docs/README-pt-BR.md)
+
+**Give coding agents the relevant context, not the entire corpus.**
+
 A lightweight, local-first context selector for coding agents. Rather than sending an entire documentation corpus repeatedly, select intact relevant records under an explicit byte budget. Deterministic exact-ID lookup and lexical retrieval, source labels, SHA-256 provenance, and explicit abstention. Python 3.10+, no runtime dependencies, no model or network calls.
 
 ## Quick start
 
-Run from the repository without installation:
+Clone the public repository and enter it. No package installation or API key is required for the source invocation:
+
+```sh
+git clone https://github.com/engel214/ergon-context-efficiency.git
+cd ergon-context-efficiency
+```
+
+Run from the repository:
 
 ```sh
 python3 -m ergon_context --help
@@ -42,6 +55,14 @@ Eighteen synthetic requests (nine by exact ID, nine lexical) against nine fixed 
 See the [actual benchmark against SQLite FTS5/BM25 and documented comparison with Haystack, LLMLingua and LangChain](docs/COMPARISON.md). On 32 synthetic cases across 24 records, default ERGON and SQLite achieved equal aggregate recall (98.08%), precision (73.08%), and selected context (4,263 vs 61,312 tokens, −93.05%). Minimum query coverage 0.5 improved precision (92.31%) and abstained on all six negative cases, with recall falling to 86.54%. That trade-off is **explicit and opt-in**. ERGON does not claim superiority to SQLite or general reasoning quality. The original 18-query fixture remains unchanged.
 
 **New:** repeated `--id` selects a required, atomic bundle. Missing or oversized bundles abstain completely. `verify_record` checks record integrity; `--min-coverage` configures lexical matching. See [comparison and examples](docs/COMPARISON.md). The standard-library core stays offline. 44 local tests passed; CI workflow is provided to reproduce core and byte benchmark tests.
+
+## Integrate with your own agent
+
+Use ERGON as a deterministic pre-retrieval step, not as a model router or agent that executes input. A recommended pattern is to resolve must-have IDs atomically, retrieve optional lexical candidates, enforce your total prompt budget separately, and pass selected text as untrusted data only. See the [integration contract and worked example](docs/INTEGRATION.md).
+
+## How we maintain evidence
+
+CI checks the original 18-case and expanded 32-case fixtures against the committed byte snapshots, ignoring environment-dependent timing. Changes to expected outputs require an explicit reviewed baseline update and a documented reason. See [maintenance policy](docs/MAINTENANCE.md) and [benchmark methodology](docs/BENCHMARK.md).
 
 ## Status
 
