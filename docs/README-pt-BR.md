@@ -18,3 +18,7 @@ Nova seleção de conjuntos obrigatórios por ID, verificador de integridade do 
 ## Integração e manutenção
 
 [Guia de integração](INTEGRATION.md) · [Política de manutenção](MAINTENANCE.md). A manutenção tem revisão diária e análise técnica semanal, com CI e validação de métricas por consulta. Não há promessa de cota, adoção ou economia universal.
+
+
+## Versão 0.3.0
+Seleção de registros obrigatórios e busca lexical opcional sob um orçamento único. Cache de digest e tamanho, limites exatos e 16 testes adicionais. [Auditoria e medições](AUDIT-0.3.md). Uso: `python3 -m ergon_context examples/records.jsonl --query 'sqlite rollback' --require-id privacy --max-bytes 4096`. A versão não promete reconhecimento semântico automático dos registros indispensáveis ou economia de créditos.
