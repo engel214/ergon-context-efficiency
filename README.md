@@ -101,3 +101,7 @@ Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root`
 Public standalone project v0.6.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
+
+## GitHub API integration (development preview)
+
+Read one bounded page of public GitHub issues or releases and select complete context locally. [Usage, verified example and limits](docs/GITHUB-INTEGRATION.md).

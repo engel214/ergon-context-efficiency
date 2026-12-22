@@ -33,3 +33,7 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 
 ## Versão 0.6.0
 Auditoria de leitura POSIX estável, raiz confiável opcional, validação da completude declarada de bundles, IDs obrigatórios independentes opcionais, preservação dos estados opcionais e limite cumulativo de contagem. Limites de termos/postings, testes macOS e verificação de pacote/versão. Nenhuma autenticação é inferida de hashes autocertificados, nem economia de cotas. [Método, regressões e limites](AUDIT-0.6.md).
+
+## Integração com API GitHub (prévia em desenvolvimento)
+
+Recupere uma página limitada de issues ou releases públicas e selecione contextos completos localmente. [Uso, exemplo validado e limites](GITHUB-INTEGRATION.md).
