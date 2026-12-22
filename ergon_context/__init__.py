@@ -9,7 +9,7 @@ from collections import Counter
 from dataclasses import dataclass
 from typing import Iterable
 
-__version__ = '0.4.0'
+__version__ = '0.5.0'
 MAX_RECORDS = 10_000
 MAX_TEXT_BYTES = 262_144
 MAX_CORPUS_BYTES = 10_000_000

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2026-12-22
+- Optional exact selected-record token budget via trusted counter; required-first integrity, explicit incomplete states, no added runtime dependency.
+- 11 additional regression tests and actual local o200k_base example. Daily/manual CI verification.
+
 ## 0.4.0 — 2026-12-22
 
 - Inverted lexical index with identical legacy ordering, optional explicit BM25-primary ranking, seven new tests.

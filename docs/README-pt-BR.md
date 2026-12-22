@@ -26,3 +26,7 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 
 ## Versão 0.4.0
 Índice invertido e ranking BM25 opcional. No SciFact (5.183 documentos, 300 consultas de teste), recall de 61,57% para 72,76% no modo BM25; SQLite FTS5 normalizado obteve 72,26%, mas teve melhores métricas de ordenação. [Avaliação, licença e limites](SCIFACT.md). Os resultados não provam economia de cotas ou superioridade geral.
+
+
+## Versão 0.5.0
+[Adaptador opcional de orçamento real de tokens por array](TOKEN-BUDGET.md) com contador explícito e seleção obrigatória preservada. Não estima cobrança, não muda modelos, não faz chamadas de rede por padrão. CI diária e manual.
