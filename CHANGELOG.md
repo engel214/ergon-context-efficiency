@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Contributor-facing project identity, onboarding and integration guide, maintenance policy and case-level byte benchmark regression gate. Existing runtime and metrics unchanged.
+
 ## 0.2.0 — 2026-12-22
 
 - Atomic required-record bundles, explicit lexical coverage threshold, content-fingerprint verifier and 15 additional regression tests.

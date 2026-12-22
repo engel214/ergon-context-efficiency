@@ -36,3 +36,13 @@ jobs:
           assert all(x['intact_records_all'] for x in challenge['summary'].values())
           print('Benchmark integrity passed; compare platform timings separately.')
           PY
+          python3 -B benchmarks/verify.py /tmp/ergon-basic.json /tmp/ergon-challenge.json
+      - name: Exercise the documented public API
+        run: |
+          python3 -B - <<'PY'
+          from ergon_context import load_jsonl, verify_record
+          result = load_jsonl('examples/records.jsonl').select_ids(['backup','privacy'], max_bytes=4096)
+          assert result['status'] == 'selected'
+          assert [r['id'] for r in result['records']] == ['backup','privacy']
+          assert all(verify_record(r) for r in result['records'])
+          PY
