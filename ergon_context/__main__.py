@@ -17,6 +17,8 @@ def main(argv=None):
     p.add_argument('--top-k', type=int, default=3)
     p.add_argument('--min-coverage', type=float, default=0.0,
                    help='Minimum fraction of normalized query terms in each lexical match')
+    p.add_argument('--ranking', choices=['coverage-first', 'bm25'], default='coverage-first',
+                   help='Optional BM25-primary ranking; default preserves legacy order')
     args = p.parse_args(argv)
     try:
         if args.required_ids and args.query is None:
@@ -24,12 +26,12 @@ def main(argv=None):
         index = load_jsonl(args.corpus)
         if args.required_ids:
             result = index.select_with_required(args.query, args.required_ids,
-                max_bytes=args.max_bytes, top_k=args.top_k, min_coverage=args.min_coverage)
+                max_bytes=args.max_bytes, top_k=args.top_k, min_coverage=args.min_coverage, ranking=args.ranking)
         elif args.record_ids and len(args.record_ids) > 1:
             result = index.select_ids(args.record_ids, max_bytes=args.max_bytes)
         else:
             result = index.select(args.query, record_id=args.record_ids[0] if args.record_ids else None,
-                max_bytes=args.max_bytes, top_k=args.top_k, min_coverage=args.min_coverage)
+                max_bytes=args.max_bytes, top_k=args.top_k, min_coverage=args.min_coverage, ranking=args.ranking)
     except InputError as exc:
         print(canonical({'status': 'invalid-input', 'error': str(exc)}), file=sys.stderr)
         return 2

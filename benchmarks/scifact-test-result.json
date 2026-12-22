@@ -1,0 +1,54 @@
+{
+  "schema": "ergon-scifact/1",
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "split": "test",
+  "queries_with_positive_labels": 300,
+  "records": 5183,
+  "top_k": 5,
+  "max_bytes": 100000,
+  "sqlite": "3.49.1",
+  "full_corpus_context_bytes_per_query": 8445828,
+  "summary": {
+    "ergon": {
+      "recall_at_5": 0.615667,
+      "precision_at_5": 0.133333,
+      "ndcg_at_5": 0.541185,
+      "mrr_at_5": 0.525667,
+      "selected_context_bytes": 2978734,
+      "median_query_ms": 3.917041,
+      "complete_recall_cases": 178,
+      "all_records_intact": true
+    },
+    "sqlite_fts5_normalized": {
+      "recall_at_5": 0.722611,
+      "precision_at_5": 0.156667,
+      "ndcg_at_5": 0.643478,
+      "mrr_at_5": 0.625722,
+      "selected_context_bytes": 2565743,
+      "median_query_ms": 5.26175,
+      "complete_recall_cases": 209,
+      "all_records_intact": true
+    },
+    "ergon_bm25": {
+      "recall_at_5": 0.727611,
+      "precision_at_5": 0.157333,
+      "ndcg_at_5": 0.64058,
+      "mrr_at_5": 0.620667,
+      "selected_context_bytes": 2569415,
+      "median_query_ms": 3.756146,
+      "complete_recall_cases": 211,
+      "all_records_intact": true
+    },
+    "ergon_prior": {
+      "recall_at_5": 0.615667,
+      "precision_at_5": 0.133333,
+      "ndcg_at_5": 0.541185,
+      "mrr_at_5": 0.525667,
+      "selected_context_bytes": 2978734,
+      "median_query_ms": 11.338667,
+      "complete_recall_cases": 178,
+      "all_records_intact": true
+    }
+  },
+  "legacy_selection_identical": true
+}

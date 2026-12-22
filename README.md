@@ -70,6 +70,16 @@ Required IDs are selected atomically, first and intact. Optional lexical matches
 
 The index caches only content digests and byte lengths; returned dictionaries are fresh. A controlled 500-record local microbenchmark preserved identical legacy outputs and measured lower repeated exact lookup time, at the expense of additional index allocations. [Audit and benchmark details](docs/AUDIT-0.3.md). No inference or subscriber quota is measured.
 
+## v0.4.0: external-corpus evaluation and scalable retrieval
+
+On the externally authored [BEIR SciFact benchmark](docs/SCIFACT.md), 5,183 documents and 300 positive-labeled test queries, the optional BM25-primary mode raised ERGON recall@5 from 61.57% to 72.76%; normalized SQLite FTS5 achieved 72.26%. SQLite retained slightly better ordering metrics. The inverted index preserved every legacy ordered selection and reduced the median local query time in this run. No universal superiority or billed-token saving is claimed.
+
+```sh
+python3 -m ergon_context examples/records.jsonl --query 'sqlite rollback' --ranking bm25 --top-k 3
+```
+
+The default remains coverage-first for compatibility; the new mode is opt-in. See [methods, licensing, train/test results, and limitations](docs/SCIFACT.md).
+
 ## Integrate with your own agent
 
 Use ERGON as a deterministic pre-retrieval step, not as a model router or agent that executes input. Use `select_with_required` to reserve must-have IDs atomically and retrieve optional lexical candidates within one array budget. Enforce the full prompt budget separately and pass selected text as untrusted data only. See the [integration contract and worked example](docs/INTEGRATION.md).
@@ -80,6 +90,6 @@ CI checks the original 18-case and expanded 32-case fixtures against the committ
 
 ## Status
 
-Public standalone project v0.3.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.4.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
