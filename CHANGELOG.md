@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 — 2026-12-22
+
+- Combined mandatory bundle + lexical retrieval with explicit partial-budget and missing-required statuses.
+- Cache record digests and byte lengths; return fresh dictionaries, enforce exact corpus array bound and reject extreme invalid coverage safely.
+- 16 new focused regression tests; 64 local tests and unchanged frozen byte benchmark snapshots. Documented microbenchmark trade-off and explicit CLI statuses.
+- CI matrix for Python 3.10 and 3.12.
+
+### Additional improvements since 0.2.0
 
 - Contributor-facing project identity, onboarding and integration guide, maintenance policy and case-level byte benchmark regression gate. Existing runtime and metrics unchanged.
 

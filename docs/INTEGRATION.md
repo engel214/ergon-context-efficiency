@@ -21,6 +21,20 @@ print([record["id"] for record in records])
 
 The caller must handle failures rather than silently omitting required context. Confirm IDs and source permissions before selecting. If a task needs a broader lexical search, use `index.select("SQLite rollback", top_k=2, max_bytes=2048)`. It may miss relevant material or match unrelated words.
 
+## Single-budget required + optional selection (v0.3)
+
+```python
+result = index.select_with_required("SQLite rollback", ["backup", "privacy"],
+                                    max_bytes=4096, top_k=1)
+if result["required_status"] != "selected":
+    raise RuntimeError("Required context could not be supplied")
+if result["status"] != "selected":
+    raise RuntimeError("Optional evidence was budget-limited; inspect before proceeding")
+records = result["records"]
+```
+
+`optional_status` distinguishes no lexical match from a blocked or incomplete optional selection. `top_k` caps optional records only. The caller determines the required IDs; ERGON cannot infer which policy or version is authoritative.
+
 ## Budget boundaries
 
 - ERGON counts canonical JSON **record array** UTF-8 bytes, not provider tokens.

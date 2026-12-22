@@ -8,6 +8,10 @@
 
 A lightweight, local-first context selector for coding agents. Rather than sending an entire documentation corpus repeatedly, select intact relevant records under an explicit byte budget. Deterministic exact-ID lookup and lexical retrieval, source labels, SHA-256 provenance, and explicit abstention. Python 3.10+, no runtime dependencies, no model or network calls.
 
+## When to use ERGON
+
+Choose ERGON for a compact local JSONL workflow with explicit required records, a byte budget, whole-record provenance, and clear abstention. Choose SQLite FTS5 directly for a persistent, larger search index or SQL integration. They can coexist; see [technical comparison](docs/COMPARISON.md).
+
 ## Quick start
 
 Clone the public repository and enter it. No package installation or API key is required for the source invocation:
@@ -27,7 +31,7 @@ python3 -m unittest discover -s tests -v
 python3 benchmarks/run.py
 ```
 
-Input: UTF-8 JSONL lines `{"id":"unique-id","text":"intact text","source":"optional provenance label"}`. Duplicate IDs/keys, oversized records and nonregular files are rejected. CLI outputs JSON. Exit 0: selected, 3: no match/insufficient budget, 2: invalid input. `--max-bytes` covers the canonical serialized JSON record array, excluding response envelope and query; it is not a token count. Query mode ranks lexical matches, not factual truth. Exact ID mode returns the requested record or abstains. No record is truncated.
+Input: UTF-8 JSONL lines `{"id":"unique-id","text":"intact text","source":"optional provenance label"}`. Duplicate IDs/keys, oversized records and nonregular files are rejected. CLI outputs JSON. Exit 0: selected, 3: no match, missing required IDs or any budget-limited selection (including partial-budget), 2: invalid input. Inspect stdout JSON status before consuming records; exit 3 may contain intact partial results. `--max-bytes` covers the canonical serialized JSON record array, excluding response envelope and query; it is not a token count. Query mode ranks lexical matches, not factual truth. Exact ID mode returns the requested record or abstains. No record is truncated.
 
 ```python
 from ergon_context import Index, Record
@@ -56,9 +60,19 @@ See the [actual benchmark against SQLite FTS5/BM25 and documented comparison wit
 
 **New:** repeated `--id` selects a required, atomic bundle. Missing or oversized bundles abstain completely. `verify_record` checks record integrity; `--min-coverage` configures lexical matching. See [comparison and examples](docs/COMPARISON.md). The standard-library core stays offline. 44 local tests passed; CI workflow is provided to reproduce core and byte benchmark tests.
 
+## v0.3.0: mandatory context plus optional retrieval
+
+```sh
+python3 -m ergon_context examples/records.jsonl --query 'sqlite rollback' --require-id privacy --top-k 1 --max-bytes 4096
+```
+
+Required IDs are selected atomically, first and intact. Optional lexical matches use only the remaining budget and never replace required records. Missing or oversized mandatory bundles return no records; a budget-limited optional selection retains the mandatory bundle but explicitly returns `partial-budget` (exit 3). `top_k` counts optional records. This is an explicit caller-specified requirement, not automatic recognition of all critical information.
+
+The index caches only content digests and byte lengths; returned dictionaries are fresh. A controlled 500-record local microbenchmark preserved identical legacy outputs and measured lower repeated exact lookup time, at the expense of additional index allocations. [Audit and benchmark details](docs/AUDIT-0.3.md). No inference or subscriber quota is measured.
+
 ## Integrate with your own agent
 
-Use ERGON as a deterministic pre-retrieval step, not as a model router or agent that executes input. A recommended pattern is to resolve must-have IDs atomically, retrieve optional lexical candidates, enforce your total prompt budget separately, and pass selected text as untrusted data only. See the [integration contract and worked example](docs/INTEGRATION.md).
+Use ERGON as a deterministic pre-retrieval step, not as a model router or agent that executes input. Use `select_with_required` to reserve must-have IDs atomically and retrieve optional lexical candidates within one array budget. Enforce the full prompt budget separately and pass selected text as untrusted data only. See the [integration contract and worked example](docs/INTEGRATION.md).
 
 ## How we maintain evidence
 
@@ -66,6 +80,6 @@ CI checks the original 18-case and expanded 32-case fixtures against the committ
 
 ## Status
 
-Public standalone project v0.2.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.3.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
