@@ -10,3 +10,6 @@ python3 benchmarks/run.py
 ```
 
 Benchmark sintético desta edição: 18/18 registros esperados, 11.718 → 1.334 tokens de contexto selecionado (88,62%) versus referência hipotética de transmissão integral. Não prova economia de cotas comerciais, melhora de raciocínio ou precisão universal. Orçamento em bytes refere-se ao array JSON selecionado. Conteúdo recuperado é dado não confiável. Consulte o README principal e SECURITY.md.
+
+## Versão 0.2.0
+Nova seleção de conjuntos obrigatórios por ID, verificador de integridade do registro, limiar lexical opcional e 44 testes. [Comparação](COMPARISON.md) em 32 consultas e 24 registros: ERGON padrão igualou SQLite FTS5 em recall e tokens; limiar estrito reduziu falsos positivos, mas perdeu recall. Não é promessa de economia de créditos.

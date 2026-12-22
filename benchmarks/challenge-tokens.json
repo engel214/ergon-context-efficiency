@@ -1,0 +1,2510 @@
+{
+  "schema": "ergon-context-comparison/1",
+  "fixture_sha256": "2b21255dab0010a84b7c297807fb8dbcf30a3fc46096f46fd8d4d2b10725673e",
+  "database": "3.49.1",
+  "records": 24,
+  "top_k": 3,
+  "cases": 32,
+  "metric_unit": "tokens:o200k_base",
+  "scope": "Synthetic labels; retrieval only. Full corpus has no top-k limitation; FTS5 and ERGON share top-k=3, with full-record outputs. Coverage .5 predeclared, not tuned. Relevance is a judgment on this fixture, no hosted LLM, no subscription savings.",
+  "summary": {
+    "full_corpus": {
+      "mean_positive_recall": 1.0,
+      "mean_positive_precision": 0.0529,
+      "positive_exact_set_count": 0,
+      "negative_abstentions": 0,
+      "positive_cases": 26,
+      "negative_cases": 6,
+      "total_context": 61312,
+      "context_reduction_vs_full_percent": 0.0,
+      "intact_records_all": true,
+      "median_query_ms": 0.000166
+    },
+    "sqlite_fts5_bm25": {
+      "mean_positive_recall_at_k": 0.9808,
+      "mean_positive_precision": 0.7308,
+      "positive_exact_set_count": 11,
+      "negative_abstentions": 4,
+      "positive_cases": 26,
+      "negative_cases": 6,
+      "total_context": 4263,
+      "context_reduction_vs_full_percent": 93.05,
+      "intact_records_all": true,
+      "median_query_ms": 0.029333
+    },
+    "ergon_default": {
+      "mean_positive_recall_at_k": 0.9808,
+      "mean_positive_precision": 0.7308,
+      "positive_exact_set_count": 11,
+      "negative_abstentions": 4,
+      "positive_cases": 26,
+      "negative_cases": 6,
+      "total_context": 4263,
+      "context_reduction_vs_full_percent": 93.05,
+      "intact_records_all": true,
+      "median_query_ms": 0.030791
+    },
+    "ergon_coverage_0_5": {
+      "mean_positive_recall_at_k": 0.8654,
+      "mean_positive_precision": 0.9231,
+      "positive_exact_set_count": 21,
+      "negative_abstentions": 6,
+      "positive_cases": 26,
+      "negative_cases": 6,
+      "total_context": 2209,
+      "context_reduction_vs_full_percent": 96.4,
+      "intact_records_all": true,
+      "median_query_ms": 0.021646
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "query": "restore checksum manifest isolated",
+      "expected": [
+        "backup-local"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.001292,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "backup-local"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.115916,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "backup-local"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.348833,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "backup-local"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.040458,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q02",
+      "query": "encrypted offsite archive retention",
+      "expected": [
+        "backup-remote"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000334,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "backup-remote"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.079042,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "backup-remote"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.027709,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "backup-remote"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 86,
+          "latency_ms": 0.021166,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q03",
+      "query": "reservation cancellation worker waits",
+      "expected": [
+        "queue-lock"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000208,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.031875,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.023,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.020417,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q04",
+      "query": "idempotency replay duplicate retry",
+      "expected": [
+        "queue-retry"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "queue-retry",
+            "api-limits"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 176,
+          "latency_ms": 0.029333,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "queue-retry",
+            "api-limits"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 176,
+          "latency_ms": 0.031791,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "queue-retry"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.021417,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q05",
+      "query": "HTTP 429 Retry-After authorization",
+      "expected": [
+        "api-limits"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "api-limits",
+            "queue-retry",
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 247,
+          "latency_ms": 0.034709,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "api-limits",
+            "queue-retry",
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 247,
+          "latency_ms": 0.041917,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "api-limits"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 94,
+          "latency_ms": 0.024958,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q06",
+      "query": "single service token expiry vault",
+      "expected": [
+        "auth-token"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "auth-token",
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 155,
+          "latency_ms": 0.029333,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "auth-token",
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 155,
+          "latency_ms": 0.031584,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "auth-token"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.022541,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q07",
+      "query": "confidential material approval destination",
+      "expected": [
+        "auth-review"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000209,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 73,
+          "latency_ms": 0.025791,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 73,
+          "latency_ms": 0.022625,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "auth-review"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 73,
+          "latency_ms": 0.020125,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q08",
+      "query": "untrusted retrieved documents private records",
+      "expected": [
+        "privacy-record"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "privacy-record",
+            "schema-2",
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 232,
+          "latency_ms": 0.034875,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "privacy-record",
+            "schema-2",
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 232,
+          "latency_ms": 0.043708,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "privacy-record"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 79,
+          "latency_ms": 0.026708,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q09",
+      "query": "SQLite FTS5 bm25 tokenization",
+      "expected": [
+        "fts-index"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "fts-index",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 166,
+          "latency_ms": 0.026,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "fts-index",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 166,
+          "latency_ms": 0.029958,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "fts-index"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.020583,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "query": "SQLite atomic rollback WAL",
+      "expected": [
+        "sqlite-tx"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 8.4e-05,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "sqlite-tx",
+            "fts-index"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 166,
+          "latency_ms": 0.112416,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "sqlite-tx",
+            "fts-index"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 166,
+          "latency_ms": 0.05,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.024291,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q11",
+      "query": "release contract documents id text source",
+      "expected": [
+        "schema-1",
+        "schema-2"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.08333333333333333,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000334,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "schema-1",
+            "schema-2",
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 234,
+          "latency_ms": 0.052583,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "schema-1",
+            "schema-2",
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 234,
+          "latency_ms": 0.059666,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "schema-1",
+            "schema-2"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 161,
+          "latency_ms": 0.04125,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q12",
+      "query": "dashboard mode accessible contrast",
+      "expected": [
+        "render-light",
+        "render-dark",
+        "accessibility"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.125,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.00025,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "render-light",
+            "render-dark",
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 226,
+          "latency_ms": 0.032666,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "render-light",
+            "render-dark",
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 226,
+          "latency_ms": 0.039125,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "render-light",
+            "render-dark",
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 226,
+          "latency_ms": 0.036375,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q13",
+      "query": "medicao contexto tokenizador latencia",
+      "expected": [
+        "medicao-pt"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "medicao-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 92,
+          "latency_ms": 0.028083,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "medicao-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 92,
+          "latency_ms": 0.024917,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "medicao-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 92,
+          "latency_ms": 0.021875,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q14",
+      "query": "actual API billing cached input model",
+      "expected": [
+        "meter-api",
+        "prompt-cache"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.08333333333333333,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000208,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "meter-api",
+            "prompt-cache",
+            "budget-memory"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 237,
+          "latency_ms": 0.036792,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "meter-api",
+            "prompt-cache",
+            "budget-memory"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 237,
+          "latency_ms": 0.042625,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "meter-api"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "exact_set": false,
+          "context": 81,
+          "latency_ms": 0.026083,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q15",
+      "query": "cafe descalcificacao residuos",
+      "expected": [
+        "cafe-pt"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "cafe-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.022708,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "cafe-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.021208,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "cafe-pt"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.045292,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q16",
+      "query": "screen reader empty loading states",
+      "expected": [
+        "accessibility"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000375,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.046042,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.0315,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "accessibility"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.023583,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q17",
+      "query": "memory pressure paging resident model",
+      "expected": [
+        "budget-memory"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000209,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "budget-memory",
+            "meter-api"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 158,
+          "latency_ms": 0.037084,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "budget-memory",
+            "meter-api"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 158,
+          "latency_ms": 0.034542,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "budget-memory"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 79,
+          "latency_ms": 0.025709,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q18",
+      "query": "byte cap overflow intact records",
+      "expected": [
+        "context-budget"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "context-budget",
+            "render-light",
+            "privacy-record"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 234,
+          "latency_ms": 0.035125,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "context-budget",
+            "render-light",
+            "privacy-record"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 234,
+          "latency_ms": 0.041,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "context-budget"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 84,
+          "latency_ms": 0.024125,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q19",
+      "query": "identical prefixes cache hit",
+      "expected": [
+        "prompt-cache"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000166,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "prompt-cache"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 81,
+          "latency_ms": 0.026542,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "prompt-cache"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 81,
+          "latency_ms": 0.02125,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "prompt-cache"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 81,
+          "latency_ms": 0.019792,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q20",
+      "query": "independent regression diff reversible deployment",
+      "expected": [
+        "review-code"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000166,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "review-code"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 83,
+          "latency_ms": 0.033959,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "review-code"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 83,
+          "latency_ms": 0.024667,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "review-code"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 83,
+          "latency_ms": 0.030625,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q21",
+      "query": "license notices publish credentials",
+      "expected": [
+        "repo-license"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 75,
+          "latency_ms": 0.028375,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 75,
+          "latency_ms": 0.033333,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 75,
+          "latency_ms": 0.020375,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q22",
+      "query": "reminders timezone stop condition",
+      "expected": [
+        "calendar"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "calendar",
+            "api-limits"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 170,
+          "latency_ms": 0.028292,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "calendar",
+            "api-limits"
+          ],
+          "recall": 1.0,
+          "precision": 0.5,
+          "exact_set": false,
+          "context": 170,
+          "latency_ms": 0.030083,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "calendar"
+          ],
+          "recall": 1.0,
+          "precision": 1.0,
+          "exact_set": true,
+          "context": 78,
+          "latency_ms": 0.020959,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q23",
+      "query": "recover original without erasing source",
+      "expected": [
+        "backup-local"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.041666666666666664,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "backup-local",
+            "repo-license",
+            "schema-1"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 238,
+          "latency_ms": 0.031458,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "backup-local",
+            "repo-license",
+            "schema-1"
+          ],
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "exact_set": false,
+          "context": 238,
+          "latency_ms": 0.039083,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": 0.0,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1,
+          "latency_ms": 0.01625,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q24",
+      "query": "stop duplicate effects after operation completion",
+      "expected": [
+        "queue-retry",
+        "queue-lock"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.08333333333333333,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000167,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "queue-retry",
+            "api-limits",
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 252,
+          "latency_ms": 0.03625,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "queue-retry",
+            "api-limits",
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 252,
+          "latency_ms": 0.041917,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "queue-retry"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "exact_set": false,
+          "context": 84,
+          "latency_ms": 0.025542,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q25",
+      "query": "safe repository release checks",
+      "expected": [
+        "review-code",
+        "repo-license"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.08333333333333333,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000166,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "review-code",
+            "repo-license",
+            "queue-lock"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 232,
+          "latency_ms": 0.02725,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "review-code",
+            "queue-lock",
+            "repo-license"
+          ],
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "exact_set": false,
+          "context": 232,
+          "latency_ms": 0.036875,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [
+            "review-code"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "exact_set": false,
+          "context": 83,
+          "latency_ms": 0.021958,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "q26",
+      "query": "minimizar contexto sem alterar registros",
+      "expected": [
+        "context-budget",
+        "medicao-pt"
+      ],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": 1.0,
+          "precision": 0.08333333333333333,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "medicao-pt"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "exact_set": false,
+          "context": 92,
+          "latency_ms": 0.025792,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "medicao-pt"
+          ],
+          "recall": 0.5,
+          "precision": 1.0,
+          "exact_set": false,
+          "context": 92,
+          "latency_ms": 0.022958,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": 0.0,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1,
+          "latency_ms": 0.013083,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n01",
+      "query": "quantum astrophysics constellation",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.01525,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.011292,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.009458,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n02",
+      "query": "botany chlorophyll photosynthesis",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.014791,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.010834,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.00975,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n03",
+      "query": "ocean whale migration",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 8.4e-05,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.01325,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.010041,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.009125,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n04",
+      "query": "dashboard dinosaur paleontology fossil",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "render-light",
+            "render-dark"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 150,
+          "latency_ms": 0.023417,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "render-light",
+            "render-dark"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 150,
+          "latency_ms": 0.028542,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.01275,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n05",
+      "query": "payment recipe sourdough",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 0.000125,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.013667,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.010125,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.009,
+          "intact_records": true
+        }
+      }
+    },
+    {
+      "id": "n06",
+      "query": "calendar ancient roman gladiators",
+      "expected": [],
+      "methods": {
+        "full_corpus": {
+          "retrieved": [
+            "accessibility",
+            "api-limits",
+            "auth-review",
+            "auth-token",
+            "backup-local",
+            "backup-remote",
+            "budget-memory",
+            "cafe-pt",
+            "calendar",
+            "context-budget",
+            "fts-index",
+            "medicao-pt",
+            "meter-api",
+            "privacy-record",
+            "prompt-cache",
+            "queue-lock",
+            "queue-retry",
+            "render-dark",
+            "render-light",
+            "repo-license",
+            "review-code",
+            "schema-1",
+            "schema-2",
+            "sqlite-tx"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 1916,
+          "latency_ms": 8.4e-05,
+          "intact_records": true
+        },
+        "sqlite_fts5_bm25": {
+          "retrieved": [
+            "calendar"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 78,
+          "latency_ms": 0.021708,
+          "intact_records": true
+        },
+        "ergon_default": {
+          "retrieved": [
+            "calendar"
+          ],
+          "recall": null,
+          "precision": 0.0,
+          "exact_set": false,
+          "context": 78,
+          "latency_ms": 0.02025,
+          "intact_records": true
+        },
+        "ergon_coverage_0_5": {
+          "retrieved": [],
+          "recall": null,
+          "precision": null,
+          "exact_set": true,
+          "context": 1,
+          "latency_ms": 0.011333,
+          "intact_records": true
+        }
+      }
+    }
+  ]
+}

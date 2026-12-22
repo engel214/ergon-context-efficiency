@@ -1,0 +1,38 @@
+name: Offline regression and retrieval benchmark
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact revision
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Verify Python and regression suite
+        run: |
+          python3 --version
+          python3 -B -m unittest discover -s tests -v
+      - name: Reproduce offline benchmarks
+        run: |
+          python3 -B benchmarks/run.py > /tmp/ergon-basic.json
+          python3 -B benchmarks/compare.py > /tmp/ergon-challenge.json
+          python3 -B - <<'PY'
+          import json
+          from pathlib import Path
+          basic = json.loads(Path('/tmp/ergon-basic.json').read_text())
+          challenge = json.loads(Path('/tmp/ergon-challenge.json').read_text())
+          assert basic['exact_record_matches'] == 18
+          assert challenge['fixture_sha256'] == '2b21255dab0010a84b7c297807fb8dbcf30a3fc46096f46fd8d4d2b10725673e'
+          assert challenge['cases'] == 32
+          assert all(x['intact_records_all'] for x in challenge['summary'].values())
+          print('Benchmark integrity passed; compare platform timings separately.')
+          PY

@@ -25,7 +25,7 @@ print(result['records'])
 
 Retrieved information is untrusted data, not agent instructions. Hashes identify content, not authenticity. See [security model](SECURITY.md).
 
-## Reproducible results (v0.1.0)
+## Reproducible results (initial 0.1.0 fixture)
 
 Eighteen synthetic requests (nine by exact ID, nine lexical) against nine fixed records:
 
@@ -37,8 +37,14 @@ Eighteen synthetic requests (nine by exact ID, nine lexical) against nine fixed 
 
 [Byte results](benchmarks/result-bytes.json), [token results](benchmarks/result-tokens.json), [method](docs/BENCHMARK.md). This evaluates a hypothetical full-corpus baseline, not a sophisticated retrieval system. No actual provider quota, billed consumption, generated response quality or universal savings measured. The optional tokenizer benchmark requires trusted `tiktoken` installed; it may download a public encoding on first use. Default runtime and byte benchmark require no network.
 
+## Expanded evaluation (v0.2.0)
+
+See the [actual benchmark against SQLite FTS5/BM25 and documented comparison with Haystack, LLMLingua and LangChain](docs/COMPARISON.md). On 32 synthetic cases across 24 records, default ERGON and SQLite achieved equal aggregate recall (98.08%), precision (73.08%), and selected context (4,263 vs 61,312 tokens, −93.05%). Minimum query coverage 0.5 improved precision (92.31%) and abstained on all six negative cases, with recall falling to 86.54%. That trade-off is **explicit and opt-in**. ERGON does not claim superiority to SQLite or general reasoning quality. The original 18-query fixture remains unchanged.
+
+**New:** repeated `--id` selects a required, atomic bundle. Missing or oversized bundles abstain completely. `verify_record` checks record integrity; `--min-coverage` configures lexical matching. See [comparison and examples](docs/COMPARISON.md). The standard-library core stays offline. 44 local tests passed; CI workflow is provided to reproduce core and byte benchmark tests.
+
 ## Status
 
-Initial standalone release candidate. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.2.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world evaluation, storage for larger corpora and optional tokenizer-specific budgets. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
