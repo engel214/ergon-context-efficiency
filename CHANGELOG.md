@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 — 2026-12-22
+- Stable bounded POSIX file reads; reject hardlinks, same-inode changes and unsafe rooted path traversal. Optional trusted-root CLI/API; in-memory retrieval remains portable.
+- Include declared required IDs in exact/bundle responses. Validate the adapter envelope and exact bytes; optional independent expected IDs, preserve optional-match metadata and bound cumulative tokenizer work. Older serialized exact/bundle envelopes need an explicit independent ID list; legacy retrieval and byte fixtures remain unchanged.
+- Explicit limits for distinct terms and posting entries; synthetic resource-envelope runner. Extend CI with macOS, version consistency and package smoke checks; no runtime dependency added. Modern SPDX package license metadata (setuptools 77+ build-only).
+
 ## 0.5.0 — 2026-12-22
 - Optional exact selected-record token budget via trusted counter; required-first integrity, explicit incomplete states, no added runtime dependency.
 - 11 additional regression tests and actual local o200k_base example. Daily/manual CI verification.
