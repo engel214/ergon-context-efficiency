@@ -96,6 +96,10 @@ Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the
 
 Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root` option to confine descriptor-based reads beneath a caller-selected trusted directory. All corpus reads require POSIX secure-open capabilities and single-link regular files. The in-memory `Index` remains portable. The token adapter validates declared required IDs, exact byte accounting and source metadata, accepts independently supplied `expected_required_ids`, preserves optional-match evidence, and bounds cumulative tokenizer input. These checks do not authenticate untrusted envelope claims. Explicit term/posting limits and a [synthetic resource runner](docs/AUDIT-0.6.md) constrain scaling risks without promising a hard RAM ceiling. See [security model](SECURITY.md) and [token contract](docs/TOKEN-BUDGET.md).
 
+## Paired context-token measurement
+
+On the same 300 SciFact test queries, two pinned local tokenizers measured roughly 12.7% fewer selected-context tokens for opt-in BM25 top 5 versus default coverage-first top 5, with higher mean recall but three individual recall losses. [Reproduction and limitations](docs/SCIFACT-TOKEN-AB.md). This is not billed-token or generated-answer-quality evidence.
+
 ## Status
 
 Public standalone project v0.6.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.

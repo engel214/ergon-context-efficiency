@@ -33,3 +33,7 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 
 ## Versão 0.6.0
 Auditoria de leitura POSIX estável, raiz confiável opcional, validação da completude declarada de bundles, IDs obrigatórios independentes opcionais, preservação dos estados opcionais e limite cumulativo de contagem. Limites de termos/postings, testes macOS e verificação de pacote/versão. Nenhuma autenticação é inferida de hashes autocertificados, nem economia de cotas. [Método, regressões e limites](AUDIT-0.6.md).
+
+## Medição pareada de tokens
+
+Em 300 consultas SciFact, dois tokenizadores mediram cerca de 12,7% menos tokens de contexto selecionado com BM25 top 5 (comparado ao padrão), e recall médio maior, mas três consultas tiveram perda de recall. [Método, resultados e limites](SCIFACT-TOKEN-AB.md). Não mede cobrança ou qualidade das respostas geradas.
