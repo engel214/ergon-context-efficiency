@@ -1,0 +1,1944 @@
+{
+  "ergon_version": "0.6.0",
+  "fixture_sha256": "51611ef8826728d37e44875b0597d9d5b9fa0634ad1575b4bd6298a0336c727d",
+  "inference_measured": true,
+  "model_identity": "SmolLM2-135M-Instruct GGUF SHA256 2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d; official llama.cpp b3991 fc83a9e5 CPU archive SHA256 2fe9a7fec4140f1e434d7e1c65c3406f58911987ae5086abd0df3c3d2b414902",
+  "prompt_protocol": "chatml",
+  "rows": [
+    {
+      "all_gold_present": true,
+      "answer": "The Alder library opens at 08:40 on Thursday.",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1698
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The records show that the Alder library opens at 08:40",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 455,
+      "prompt_tokens": {
+        "cl100k_base": 351,
+        "o200k_base": 349
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 455,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The records show that the Alder library opens at 08:40",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 455,
+      "prompt_tokens": {
+        "cl100k_base": 351,
+        "o200k_base": 349
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 455,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Birch library's reading room seats 46 people.",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "full",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 2339,
+      "prompt_tokens": {
+        "cl100k_base": 1719,
+        "o200k_base": 1701
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 2339,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 548,
+      "prompt_tokens": {
+        "cl100k_base": 419,
+        "o200k_base": 417
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 548,
+      "selected_ids": [
+        "r04",
+        "r03",
+        "r02",
+        "r01",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 548,
+      "prompt_tokens": {
+        "cl100k_base": 419,
+        "o200k_base": 417
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 548,
+      "selected_ids": [
+        "r04",
+        "r03",
+        "r02",
+        "r01",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Copper shuttle departs from the Birch library.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Copper shuttle departs from platform 7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "coverage_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 443,
+      "prompt_tokens": {
+        "cl100k_base": 347,
+        "o200k_base": 346
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 443,
+      "selected_ids": [
+        "r05",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Copper shuttle departs from platform 7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "bm25_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 443,
+      "prompt_tokens": {
+        "cl100k_base": 347,
+        "o200k_base": 346
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 443,
+      "selected_ids": [
+        "r05",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Silver shuttle has a baggage allowance of 12 kilograms per rider.",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2339,
+      "prompt_tokens": {
+        "cl100k_base": 1720,
+        "o200k_base": 1702
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 2339,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 530,
+      "prompt_tokens": {
+        "cl100k_base": 409,
+        "o200k_base": 407
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 530,
+      "selected_ids": [
+        "r08",
+        "r07",
+        "r06",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 530,
+      "prompt_tokens": {
+        "cl100k_base": 409,
+        "o200k_base": 407
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 530,
+      "selected_ids": [
+        "r08",
+        "r07",
+        "r06",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Based on the information provided, the adult admission price at Museum Oriole, in",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2341,
+      "prompt_tokens": {
+        "cl100k_base": 1723,
+        "o200k_base": 1704
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 2341,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The adult admission price at Museum Oriole, in crowns, is 6 crowns",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 436,
+      "prompt_tokens": {
+        "cl100k_base": 370,
+        "o200k_base": 359
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 436,
+      "selected_ids": [
+        "r09",
+        "r10",
+        "r11",
+        "r12"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The adult admission price at Museum Oriole, in crowns, is 6 crowns",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 436,
+      "prompt_tokens": {
+        "cl100k_base": 370,
+        "o200k_base": 359
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 436,
+      "selected_ids": [
+        "r09",
+        "r10",
+        "r11",
+        "r12"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Marigold committee manages Museum Finch's renovation.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "full",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1716,
+        "o200k_base": 1698
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Cypress committee manages Museum Finch's renovation.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "coverage_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 521,
+      "prompt_tokens": {
+        "cl100k_base": 429,
+        "o200k_base": 418
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 521,
+      "selected_ids": [
+        "r12",
+        "r11",
+        "r10",
+        "r09",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Cypress committee manages Museum Finch's renovation.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "bm25_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 521,
+      "prompt_tokens": {
+        "cl100k_base": 429,
+        "o200k_base": 418
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 521,
+      "selected_ids": [
+        "r12",
+        "r11",
+        "r10",
+        "r09",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Heliotrope device uses the connector M4.",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "full",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1719,
+        "o200k_base": 1701
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Heliotrope device uses connector K7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "coverage_top5",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 432,
+      "prompt_tokens": {
+        "cl100k_base": 348,
+        "o200k_base": 348
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 432,
+      "selected_ids": [
+        "r13",
+        "r15",
+        "r14",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Heliotrope device uses connector K7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "bm25_top5",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 432,
+      "prompt_tokens": {
+        "cl100k_base": 348,
+        "o200k_base": 348
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 432,
+      "selected_ids": [
+        "r13",
+        "r15",
+        "r14",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The maintenance interval in days for the Marigold device is 21 days",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2337,
+      "prompt_tokens": {
+        "cl100k_base": 1718,
+        "o200k_base": 1700
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 2337,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The records only provide the information about the maintenance interval of the Marigold device",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 522,
+      "prompt_tokens": {
+        "cl100k_base": 406,
+        "o200k_base": 405
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 522,
+      "selected_ids": [
+        "r16",
+        "r15",
+        "r14",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The records only provide the information about the maintenance interval of the Marigold device",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 522,
+      "prompt_tokens": {
+        "cl100k_base": 406,
+        "o200k_base": 405
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 522,
+      "selected_ids": [
+        "r16",
+        "r15",
+        "r14",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Oak festival begins on April 19th.",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 523,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 392
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 523,
+      "selected_ids": [
+        "r17",
+        "r19",
+        "r18",
+        "r20",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 523,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 392
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 523,
+      "selected_ids": [
+        "r17",
+        "r19",
+        "r18",
+        "r20",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Cedar festival food booth is located in sector H.",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 511,
+      "prompt_tokens": {
+        "cl100k_base": 392,
+        "o200k_base": 387
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 511,
+      "selected_ids": [
+        "r20",
+        "r19",
+        "r18",
+        "r17",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 511,
+      "prompt_tokens": {
+        "cl100k_base": 392,
+        "o200k_base": 387
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 511,
+      "selected_ids": [
+        "r20",
+        "r19",
+        "r18",
+        "r17",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Quartz warehouse inventory review is reviewed on the weekday of May 23",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 519,
+      "prompt_tokens": {
+        "cl100k_base": 396,
+        "o200k_base": 393
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 519,
+      "selected_ids": [
+        "r21",
+        "r23",
+        "r22",
+        "r24",
+        "r17"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 519,
+      "prompt_tokens": {
+        "cl100k_base": 396,
+        "o200k_base": 393
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 519,
+      "selected_ids": [
+        "r21",
+        "r23",
+        "r22",
+        "r24",
+        "r17"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Amber warehouse supervisor's extension is 619.",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "full",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1716,
+        "o200k_base": 1698
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Amber warehouse supervisor's extension is 619.",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "coverage_top5",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 516,
+      "prompt_tokens": {
+        "cl100k_base": 395,
+        "o200k_base": 394
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 516,
+      "selected_ids": [
+        "r24",
+        "r23",
+        "r22",
+        "r21",
+        "r15"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Amber warehouse supervisor's extension is 619.",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "bm25_top5",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 516,
+      "prompt_tokens": {
+        "cl100k_base": 395,
+        "o200k_base": 394
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 516,
+      "selected_ids": [
+        "r24",
+        "r23",
+        "r22",
+        "r21",
+        "r15"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The street address of the Alder library is 08:40 on",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1719,
+        "o200k_base": 1700
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The street address of the Alder library is 08:40 on",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 541,
+      "prompt_tokens": {
+        "cl100k_base": 413,
+        "o200k_base": 411
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 541,
+      "selected_ids": [
+        "r01",
+        "r03",
+        "r07",
+        "r08",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The street address of the Alder library is 08:40 on",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 541,
+      "prompt_tokens": {
+        "cl100k_base": 413,
+        "o200k_base": 411
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 541,
+      "selected_ids": [
+        "r01",
+        "r03",
+        "r07",
+        "r08",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Copper shuttle is driven by the Birch library.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2333,
+      "prompt_tokens": {
+        "cl100k_base": 1714,
+        "o200k_base": 1696
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2333,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Copper shuttle is driven by the Silver shuttle.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "coverage_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 440,
+      "prompt_tokens": {
+        "cl100k_base": 344,
+        "o200k_base": 343
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 440,
+      "selected_ids": [
+        "r05",
+        "r07",
+        "r06",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Copper shuttle is driven by the Silver shuttle.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "bm25_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 440,
+      "prompt_tokens": {
+        "cl100k_base": 344,
+        "o200k_base": 343
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 440,
+      "selected_ids": [
+        "r05",
+        "r07",
+        "r06",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Marigold device is a device that supports 256 samples per",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2336,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2336,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Marigold device has a color of \"Red.\"",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "coverage_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 430,
+      "prompt_tokens": {
+        "cl100k_base": 346,
+        "o200k_base": 346
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 430,
+      "selected_ids": [
+        "r16",
+        "r14",
+        "r15",
+        "r13"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The Marigold device has a color of \"Red.\"",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "bm25_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 430,
+      "prompt_tokens": {
+        "cl100k_base": 346,
+        "o200k_base": 346
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 430,
+      "selected_ids": [
+        "r16",
+        "r14",
+        "r15",
+        "r13"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The telephone number for the Oak festival organizers is 123-45",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1719,
+        "o200k_base": 1701
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The telephone number for the Oak festival organizers is: 123-4",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 423,
+      "prompt_tokens": {
+        "cl100k_base": 328,
+        "o200k_base": 324
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 423,
+      "selected_ids": [
+        "r19",
+        "r17",
+        "r20",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The telephone number for the Oak festival organizers is: 123-4",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 423,
+      "prompt_tokens": {
+        "cl100k_base": 328,
+        "o200k_base": 324
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 423,
+      "selected_ids": [
+        "r19",
+        "r17",
+        "r20",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Amber warehouse conducts inventory checks on the weekdays of April 19",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1717,
+        "o200k_base": 1699
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 423,
+      "prompt_tokens": {
+        "cl100k_base": 328,
+        "o200k_base": 326
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 423,
+      "selected_ids": [
+        "r22",
+        "r24",
+        "r21",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 423,
+      "prompt_tokens": {
+        "cl100k_base": 328,
+        "o200k_base": 326
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 423,
+      "selected_ids": [
+        "r22",
+        "r24",
+        "r21",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Silver shuttle leaves for Brookford at 14:25.",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2338,
+      "prompt_tokens": {
+        "cl100k_base": 1719,
+        "o200k_base": 1701
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 2338,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Silver shuttle departs from platform 5 for Brookford.",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "coverage_top5",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 445,
+      "prompt_tokens": {
+        "cl100k_base": 349,
+        "o200k_base": 348
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 445,
+      "selected_ids": [
+        "r06",
+        "r08",
+        "r05",
+        "r07"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Silver shuttle departs from platform 5 for Brookford.",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "bm25_top5",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 445,
+      "prompt_tokens": {
+        "cl100k_base": 349,
+        "o200k_base": 348
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 445,
+      "selected_ids": [
+        "r06",
+        "r08",
+        "r05",
+        "r07"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "The Cedar festival lasts 5 days.",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "full",
+      "model_output_tokens": 9,
+      "model_prompt_tokens": 2335,
+      "prompt_tokens": {
+        "cl100k_base": 1716,
+        "o200k_base": 1698
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 2335,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 518,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 395
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 518,
+      "selected_ids": [
+        "r18",
+        "r20",
+        "r17",
+        "r15",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "Records:",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 518,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 395
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 518,
+      "selected_ids": [
+        "r18",
+        "r20",
+        "r17",
+        "r15",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2340,
+      "prompt_tokens": {
+        "cl100k_base": 1721,
+        "o200k_base": 1703
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2340,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 434,
+      "prompt_tokens": {
+        "cl100k_base": 350,
+        "o200k_base": 350
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 434,
+      "selected_ids": [
+        "r15",
+        "r13",
+        "r16",
+        "r14"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 434,
+      "prompt_tokens": {
+        "cl100k_base": 350,
+        "o200k_base": 350
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 434,
+      "selected_ids": [
+        "r15",
+        "r13",
+        "r16",
+        "r14"
+      ]
+    }
+  ],
+  "schema": "ergon/synthetic-context-qa/1",
+  "summary": {
+    "bm25_top5": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 9610,
+      "model_output_tokens_total": 212,
+      "prompt_tokens_total": {
+        "cl100k_base": 7514,
+        "o200k_base": 7458
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    },
+    "coverage_top5": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 9610,
+      "model_output_tokens_total": 212,
+      "prompt_tokens_total": {
+        "cl100k_base": 7514,
+        "o200k_base": 7458
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    },
+    "full": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 46744,
+      "model_output_tokens_total": 287,
+      "prompt_tokens_total": {
+        "cl100k_base": 34358,
+        "o200k_base": 33995
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    }
+  }
+}
