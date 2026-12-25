@@ -33,3 +33,7 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 
 ## Versão 0.6.0
 Auditoria de leitura POSIX estável, raiz confiável opcional, validação da completude declarada de bundles, IDs obrigatórios independentes opcionais, preservação dos estados opcionais e limite cumulativo de contagem. Limites de termos/postings, testes macOS e verificação de pacote/versão. Nenhuma autenticação é inferida de hashes autocertificados, nem economia de cotas. [Método, regressões e limites](AUDIT-0.6.md).
+
+## Contribuições técnicas externas
+
+- [@danielfullsite](https://github.com/danielfullsite) — Revisão técnica externa do ERGON v0.6.0, destacando os trade-offs de recuperação e abstenção por consulta com Memora Checks 0.1.8. [Revisão original](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662). Análise de resultados publicados, não reprodução independente do benchmark.
