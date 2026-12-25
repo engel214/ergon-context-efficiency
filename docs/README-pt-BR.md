@@ -28,12 +28,12 @@ Seleção de registros obrigatórios e busca lexical opcional sob um orçamento 
 Índice invertido e ranking BM25 opcional. No SciFact (5.183 documentos, 300 consultas de teste), recall de 61,57% para 72,76% no modo BM25; SQLite FTS5 normalizado obteve 72,26%, mas teve melhores métricas de ordenação. [Avaliação, licença e limites](SCIFACT.md). Os resultados não provam economia de cotas ou superioridade geral.
 
 
+## Medição pareada de tokens
+
+Em 300 consultas SciFact, dois tokenizadores mediram cerca de 12,7% menos tokens de contexto selecionado com BM25 top 5 (comparado ao padrão), e recall médio maior, mas três consultas tiveram perda de recall. [Método, resultados e limites](SCIFACT-TOKEN-AB.md). Não mede cobrança ou qualidade das respostas geradas.
+
 ## Versão 0.5.0
 [Adaptador opcional de orçamento real de tokens por array](TOKEN-BUDGET.md) com contador explícito e seleção obrigatória preservada. Não estima cobrança, não muda modelos, não faz chamadas de rede por padrão. CI diária e manual.
 
 ## Versão 0.6.0
 Auditoria de leitura POSIX estável, raiz confiável opcional, validação da completude declarada de bundles, IDs obrigatórios independentes opcionais, preservação dos estados opcionais e limite cumulativo de contagem. Limites de termos/postings, testes macOS e verificação de pacote/versão. Nenhuma autenticação é inferida de hashes autocertificados, nem economia de cotas. [Método, regressões e limites](AUDIT-0.6.md).
-
-## Medição pareada de tokens
-
-Em 300 consultas SciFact, dois tokenizadores mediram cerca de 12,7% menos tokens de contexto selecionado com BM25 top 5 (comparado ao padrão), e recall médio maior, mas três consultas tiveram perda de recall. [Método, resultados e limites](SCIFACT-TOKEN-AB.md). Não mede cobrança ou qualidade das respostas geradas.

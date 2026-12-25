@@ -88,6 +88,10 @@ Use ERGON as a deterministic pre-retrieval step, not as a model router or agent 
 
 CI checks the original 18-case and expanded 32-case fixtures against the committed byte snapshots, ignoring environment-dependent timing. Changes to expected outputs require an explicit reviewed baseline update and a documented reason. See [maintenance policy](docs/MAINTENANCE.md) and [benchmark methodology](docs/BENCHMARK.md).
 
+## Paired context-token measurement
+
+On the same 300 SciFact test queries, two pinned local tokenizers measured roughly 12.7% fewer selected-context tokens for opt-in BM25 top 5 versus default coverage-first top 5, with higher mean recall but three individual recall losses. [Reproduction and limitations](docs/SCIFACT-TOKEN-AB.md). This is not billed-token or generated-answer-quality evidence.
+
 ## v0.5.0: optional exact context-token budget
 
 Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the selected record array's token budget while retaining required IDs atomically. Runtime stays standard-library-only; the adapter is optional, and it does not count billing or entire prompts. CI also runs on manual dispatch and a staggered daily schedule.
@@ -95,10 +99,6 @@ Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the
 ## v0.6.0: audited file and token contracts
 
 Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root` option to confine descriptor-based reads beneath a caller-selected trusted directory. All corpus reads require POSIX secure-open capabilities and single-link regular files. The in-memory `Index` remains portable. The token adapter validates declared required IDs, exact byte accounting and source metadata, accepts independently supplied `expected_required_ids`, preserves optional-match evidence, and bounds cumulative tokenizer input. These checks do not authenticate untrusted envelope claims. Explicit term/posting limits and a [synthetic resource runner](docs/AUDIT-0.6.md) constrain scaling risks without promising a hard RAM ceiling. See [security model](SECURITY.md) and [token contract](docs/TOKEN-BUDGET.md).
-
-## Paired context-token measurement
-
-On the same 300 SciFact test queries, two pinned local tokenizers measured roughly 12.7% fewer selected-context tokens for opt-in BM25 top 5 versus default coverage-first top 5, with higher mean recall but three individual recall losses. [Reproduction and limitations](docs/SCIFACT-TOKEN-AB.md). This is not billed-token or generated-answer-quality evidence.
 
 ## Status
 
