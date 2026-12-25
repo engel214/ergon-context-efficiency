@@ -70,6 +70,10 @@ Required IDs are selected atomically, first and intact. Optional lexical matches
 
 The index caches only content digests and byte lengths; returned dictionaries are fresh. A controlled 500-record local microbenchmark preserved identical legacy outputs and measured lower repeated exact lookup time, at the expense of additional index allocations. [Audit and benchmark details](docs/AUDIT-0.3.md). No inference or subscriber quota is measured.
 
+## GitHub API integration (development preview)
+
+Read one bounded page of public GitHub issues or releases and select complete context locally. [Usage, verified example and limits](docs/GITHUB-INTEGRATION.md).
+
 ## v0.4.0: external-corpus evaluation and scalable retrieval
 
 On the externally authored [BEIR SciFact benchmark](docs/SCIFACT.md), 5,183 documents and 300 positive-labeled test queries, the optional BM25-primary mode raised ERGON recall@5 from 61.57% to 72.76%; normalized SQLite FTS5 achieved 72.26%. SQLite retained slightly better ordering metrics. The inverted index preserved every legacy ordered selection and reduced the median local query time in this run. No universal superiority or billed-token saving is claimed.
@@ -101,7 +105,3 @@ Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root`
 Public standalone project v0.6.0 under active development. No external adoption, stars, contributors or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
-
-## GitHub API integration (development preview)
-
-Read one bounded page of public GitHub issues or releases and select complete context locally. [Usage, verified example and limits](docs/GITHUB-INTEGRATION.md).
