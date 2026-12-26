@@ -48,6 +48,9 @@ def inputs(data, name):
         if not isinstance(expected, list):
             raise ValueError("expected must be a list")
         label(row["id"])
+        if name not in row["methods"]:
+            known = sorted(m for m in row["methods"] if re.fullmatch(r"[A-Za-z0-9_.:-]{1,128}", m) and m != "full_corpus")
+            raise ValueError(f"unknown method {name}; available: {', '.join(known)}")
         sources = row["methods"][name]["retrieved"]
         for ids in (expected, sources):
             if not isinstance(ids, list) or len(ids) > 4096:

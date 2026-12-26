@@ -43,3 +43,9 @@ class Boundaries(unittest.TestCase):
     def test_unranked(self):
         with self.assertRaisesRegex(ValueError, "unranked"):
             report.inputs({"rows": []}, "full_corpus")
+
+    def test_unknown_method_names_the_ranked_choices(self):
+        methods = {"b": {"retrieved": []}, "a": {"retrieved": []}, "full_corpus": {}, "x|y": {}}
+        row = {"id": "q", "expected": [], "methods": methods}
+        with self.assertRaisesRegex(ValueError, "^unknown method z; available: a, b$"):
+            report.inputs({"rows": [row]}, "z")
