@@ -1,0 +1,38 @@
+{
+  "schema": "ergon-context-comparison/1",
+  "top_k": 3,
+  "rows": [
+    {
+      "id": "rank-only",
+      "expected": ["a"],
+      "methods": {
+        "before": {"retrieved": ["a", "x", "y"]},
+        "after": {"retrieved": ["x", "a", "y"]}
+      }
+    },
+    {
+      "id": "partial-loss",
+      "expected": ["a", "b"],
+      "methods": {
+        "before": {"retrieved": ["a", "b", "x"]},
+        "after": {"retrieved": ["a", "x", "y"]}
+      }
+    },
+    {
+      "id": "empty-answerable",
+      "expected": ["a"],
+      "methods": {
+        "before": {"retrieved": ["a"]},
+        "after": {"retrieved": []}
+      }
+    },
+    {
+      "id": "unchanged",
+      "expected": ["a"],
+      "methods": {
+        "before": {"retrieved": ["x", "a"]},
+        "after": {"retrieved": ["x", "a"]}
+      }
+    }
+  ]
+}
