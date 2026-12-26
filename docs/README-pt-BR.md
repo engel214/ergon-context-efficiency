@@ -24,6 +24,10 @@ Nova seleção de conjuntos obrigatórios por ID, verificador de integridade do 
 Seleção de registros obrigatórios e busca lexical opcional sob um orçamento único. Cache de digest e tamanho, limites exatos e 16 testes adicionais. [Auditoria e medições](AUDIT-0.3.md). Uso: `python3 -m ergon_context examples/records.jsonl --query 'sqlite rollback' --require-id privacy --max-bytes 4096`. A versão não promete reconhecimento semântico automático dos registros indispensáveis ou economia de créditos.
 
 
+## Integração com API GitHub (prévia em desenvolvimento)
+
+Recupere uma página limitada de issues ou releases públicas e selecione contextos completos localmente. [Uso, exemplo validado e limites](GITHUB-INTEGRATION.md).
+
 ## Versão 0.4.0
 Índice invertido e ranking BM25 opcional. No SciFact (5.183 documentos, 300 consultas de teste), recall de 61,57% para 72,76% no modo BM25; SQLite FTS5 normalizado obteve 72,26%, mas teve melhores métricas de ordenação. [Avaliação, licença e limites](SCIFACT.md). Os resultados não provam economia de cotas ou superioridade geral.
 
