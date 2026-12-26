@@ -121,7 +121,9 @@ def main():
         negatives = [row for row in data["rows"] if not row["expected"]]
         abstained = lambda name: sum(not any(s is not None for s in r["methods"][name]["retrieved"][:k]) for r in negatives)
         print(f"recall@{k} ({result['scored']} answerable queries): {result['recall_before']} -> {result['recall_after']}")
-        print(f"correct abstentions ({len(negatives)} negative queries): {abstained(args.before)}/{len(negatives)} -> {abstained(args.after)}/{len(negatives)}")
+        count = len(negatives)
+        rates = f"{abstained(args.before)}/{count} -> {abstained(args.after)}/{count}" if count else "N/A"
+        print(f"correct abstentions ({count} negative queries): {rates}")
         print(f"\n| Query | Change | {args.before} | {args.after} |\n| --- | --- | --- | --- |")
         for row in data["rows"]:
             if row["id"] in changed:
