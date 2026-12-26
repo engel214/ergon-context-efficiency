@@ -1,0 +1,164 @@
+{
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "baseline_full_corpus_theoretical": {
+    "complete_gold_cases": 300,
+    "context_bytes_per_query": 8445828,
+    "mean_positive_recall": 1.0,
+    "tokens_per_query": {
+      "cl100k_base": 1956367,
+      "o200k_base": 1929677
+    },
+    "tokens_total": {
+      "cl100k_base": 586910100,
+      "o200k_base": 578903100
+    },
+    "zero_gold_cases": 0
+  },
+  "encodings": [
+    "cl100k_base",
+    "o200k_base"
+  ],
+  "ergon_version": "0.6.0",
+  "limitations": [
+    "Full corpus is a theoretical baseline and may exceed model context windows.",
+    "Same fixed external relevance labels and queries across methods; retrieval only.",
+    "SciFact test split was used in prior project evaluation: not a new blind holdout.",
+    "No provider usage or generated response quality evaluated; no paid API.",
+    "Exact encoding counts apply to the serialized record array, not complete messages, billing, or arbitrary models.",
+    "Positive relevance annotations may be incomplete; unlabeled documents are not assured irrelevant."
+  ],
+  "max_selected_context_bytes": 100000,
+  "paired_comparisons": {
+    "ergon_bm25_top5_vs_ergon_bm25_top20": {
+      "complete_gold_lost_cases": 32,
+      "higher_recall_cases": 0,
+      "lower_recall_cases": 41,
+      "same_recall_cases": 259,
+      "token_reduction_percent": {
+        "cl100k_base": 74.90968,
+        "o200k_base": 74.910714
+      }
+    },
+    "ergon_bm25_top5_vs_ergon_coverage_top5": {
+      "complete_gold_lost_cases": 2,
+      "higher_recall_cases": 39,
+      "lower_recall_cases": 3,
+      "same_recall_cases": 258,
+      "token_reduction_percent": {
+        "cl100k_base": 12.767962,
+        "o200k_base": 12.742817
+      }
+    },
+    "ergon_bm25_top5_vs_sqlite_bm25_top5": {
+      "complete_gold_lost_cases": 0,
+      "higher_recall_cases": 2,
+      "lower_recall_cases": 1,
+      "same_recall_cases": 297,
+      "token_reduction_percent": {
+        "cl100k_base": -0.16963,
+        "o200k_base": -0.17906
+      }
+    }
+  },
+  "python": "3.12.16",
+  "queries": 300,
+  "records": 5183,
+  "schema": "ergon/scifact-token-ab/1",
+  "split": "test",
+  "sqlite": "3.55.0",
+  "summary": {
+    "ergon_bm25_top20": {
+      "all_returned_records_intact": true,
+      "complete_gold_cases": 243,
+      "context_bytes_total": 10273413,
+      "mean_positive_precision": 0.046167,
+      "mean_positive_recall": 0.829222,
+      "median_context_tokens": {
+        "cl100k_base": 7659.0,
+        "o200k_base": 7556.5
+      },
+      "reduction_vs_theoretical_full_percent": {
+        "cl100k_base": 99.592573,
+        "o200k_base": 99.592846
+      },
+      "status_counts": {
+        "selected": 300
+      },
+      "tokens_total": {
+        "cl100k_base": 2391233,
+        "o200k_base": 2357030
+      },
+      "zero_gold_cases": 46
+    },
+    "ergon_bm25_top5": {
+      "all_returned_records_intact": true,
+      "complete_gold_cases": 211,
+      "context_bytes_total": 2569415,
+      "mean_positive_precision": 0.157333,
+      "mean_positive_recall": 0.727611,
+      "median_context_tokens": {
+        "cl100k_base": 1905.0,
+        "o200k_base": 1879.0
+      },
+      "reduction_vs_theoretical_full_percent": {
+        "cl100k_base": 99.897775,
+        "o200k_base": 99.897848
+      },
+      "status_counts": {
+        "selected": 300
+      },
+      "tokens_total": {
+        "cl100k_base": 599968,
+        "o200k_base": 591362
+      },
+      "zero_gold_cases": 75
+    },
+    "ergon_coverage_top5": {
+      "all_returned_records_intact": true,
+      "complete_gold_cases": 178,
+      "context_bytes_total": 2978734,
+      "mean_positive_precision": 0.133333,
+      "mean_positive_recall": 0.615667,
+      "median_context_tokens": {
+        "cl100k_base": 2110.0,
+        "o200k_base": 2082.0
+      },
+      "reduction_vs_theoretical_full_percent": {
+        "cl100k_base": 99.882813,
+        "o200k_base": 99.88293
+      },
+      "status_counts": {
+        "selected": 300
+      },
+      "tokens_total": {
+        "cl100k_base": 687784,
+        "o200k_base": 677723
+      },
+      "zero_gold_cases": 108
+    },
+    "sqlite_bm25_top5": {
+      "all_returned_records_intact": true,
+      "complete_gold_cases": 209,
+      "context_bytes_total": 2565743,
+      "mean_positive_precision": 0.156667,
+      "mean_positive_recall": 0.722611,
+      "median_context_tokens": {
+        "cl100k_base": 1878.5,
+        "o200k_base": 1860.5
+      },
+      "reduction_vs_theoretical_full_percent": {
+        "cl100k_base": 99.897948,
+        "o200k_base": 99.89803
+      },
+      "status_counts": {
+        "selected": 300
+      },
+      "tokens_total": {
+        "cl100k_base": 598952,
+        "o200k_base": 590305
+      },
+      "zero_gold_cases": 76
+    }
+  },
+  "tiktoken": "0.12.0"
+}

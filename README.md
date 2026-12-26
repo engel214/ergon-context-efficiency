@@ -88,6 +88,10 @@ Use ERGON as a deterministic pre-retrieval step, not as a model router or agent 
 
 CI checks the original 18-case and expanded 32-case fixtures against the committed byte snapshots, ignoring environment-dependent timing. Changes to expected outputs require an explicit reviewed baseline update and a documented reason. See [maintenance policy](docs/MAINTENANCE.md) and [benchmark methodology](docs/BENCHMARK.md).
 
+## Paired context-token measurement
+
+On the same 300 SciFact test queries, two pinned local tokenizers measured roughly 12.7% fewer selected-context tokens for opt-in BM25 top 5 versus default coverage-first top 5, with higher mean recall but three individual recall losses. [Reproduction and limitations](docs/SCIFACT-TOKEN-AB.md). This is not billed-token or generated-answer-quality evidence.
+
 ## v0.5.0: optional exact context-token budget
 
 Use [the caller-provided tokenizer adapter](docs/TOKEN-BUDGET.md) to enforce the selected record array's token budget while retaining required IDs atomically. Runtime stays standard-library-only; the adapter is optional, and it does not count billing or entire prompts. CI also runs on manual dispatch and a staggered daily schedule.
