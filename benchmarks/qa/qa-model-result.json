@@ -1,0 +1,1943 @@
+{
+  "ergon_version": "0.6.0",
+  "fixture_sha256": "51611ef8826728d37e44875b0597d9d5b9fa0634ad1575b4bd6298a0336c727d",
+  "inference_measured": true,
+  "model_identity": "SmolLM2-135M-Instruct Q4 GGUF SHA256 2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d; official llama.cpp b3991 fc83a9e5 CPU archive SHA256 2fe9a7fec4140f1e434d7e1c65c3406f58911987ae5086abd0df3c3d2b414902",
+  "rows": [
+    {
+      "all_gold_present": true,
+      "answer": " 10:20",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "full",
+      "model_output_tokens": 7,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1666
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 445,
+      "prompt_tokens": {
+        "cl100k_base": 319,
+        "o200k_base": 317
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 445,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "08:40",
+      "id": "q01",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 445,
+      "prompt_tokens": {
+        "cl100k_base": 319,
+        "o200k_base": 317
+      },
+      "required_ids": [
+        "r01"
+      ],
+      "runtime_prompt_evaluated": 445,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Birch library's reading room seats 62 people.",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "full",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 2329,
+      "prompt_tokens": {
+        "cl100k_base": 1687,
+        "o200k_base": 1669
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 2329,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Birch library's reading room seats 62 people.",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "coverage_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 538,
+      "prompt_tokens": {
+        "cl100k_base": 387,
+        "o200k_base": 385
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 538,
+      "selected_ids": [
+        "r04",
+        "r03",
+        "r02",
+        "r01",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Birch library's reading room seats 62 people.",
+      "answerable": true,
+      "correct": false,
+      "gold": "62",
+      "id": "q02",
+      "mode": "bm25_top5",
+      "model_output_tokens": 13,
+      "model_prompt_tokens": 538,
+      "prompt_tokens": {
+        "cl100k_base": 387,
+        "o200k_base": 385
+      },
+      "required_ids": [
+        "r04"
+      ],
+      "runtime_prompt_evaluated": 538,
+      "selected_ids": [
+        "r04",
+        "r03",
+        "r02",
+        "r01",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Copper shuttle departs from platform 7 for Glenport.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "full",
+      "model_output_tokens": 14,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Copper shuttle departs from platform 7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "coverage_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 433,
+      "prompt_tokens": {
+        "cl100k_base": 315,
+        "o200k_base": 314
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 433,
+      "selected_ids": [
+        "r05",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Copper shuttle departs from platform 7.",
+      "answerable": true,
+      "correct": false,
+      "gold": "7",
+      "id": "q03",
+      "mode": "bm25_top5",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 433,
+      "prompt_tokens": {
+        "cl100k_base": 315,
+        "o200k_base": 314
+      },
+      "required_ids": [
+        "r05"
+      ],
+      "runtime_prompt_evaluated": 433,
+      "selected_ids": [
+        "r05",
+        "r06",
+        "r07",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " 19 kilograms",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "full",
+      "model_output_tokens": 5,
+      "model_prompt_tokens": 2329,
+      "prompt_tokens": {
+        "cl100k_base": 1688,
+        "o200k_base": 1670
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 2329,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 520,
+      "prompt_tokens": {
+        "cl100k_base": 377,
+        "o200k_base": 375
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 520,
+      "selected_ids": [
+        "r08",
+        "r07",
+        "r06",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "18",
+      "id": "q04",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 520,
+      "prompt_tokens": {
+        "cl100k_base": 377,
+        "o200k_base": 375
+      },
+      "required_ids": [
+        "r08"
+      ],
+      "runtime_prompt_evaluated": 520,
+      "selected_ids": [
+        "r08",
+        "r07",
+        "r06",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The adult admission price at Museum Oriole, in crowns is $19.",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2331,
+      "prompt_tokens": {
+        "cl100k_base": 1691,
+        "o200k_base": 1672
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 2331,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 426,
+      "prompt_tokens": {
+        "cl100k_base": 338,
+        "o200k_base": 327
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 426,
+      "selected_ids": [
+        "r09",
+        "r10",
+        "r11",
+        "r12"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "14",
+      "id": "q05",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 426,
+      "prompt_tokens": {
+        "cl100k_base": 338,
+        "o200k_base": 327
+      },
+      "required_ids": [
+        "r09"
+      ],
+      "runtime_prompt_evaluated": 426,
+      "selected_ids": [
+        "r09",
+        "r10",
+        "r11",
+        "r12"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Marigold committee.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "full",
+      "model_output_tokens": 7,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1684,
+        "o200k_base": 1666
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 511,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 386
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 511,
+      "selected_ids": [
+        "r12",
+        "r11",
+        "r10",
+        "r09",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "Cypress",
+      "id": "q06",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 511,
+      "prompt_tokens": {
+        "cl100k_base": 397,
+        "o200k_base": 386
+      },
+      "required_ids": [
+        "r12"
+      ],
+      "runtime_prompt_evaluated": 511,
+      "selected_ids": [
+        "r12",
+        "r11",
+        "r10",
+        "r09",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Heliotrope device uses connector M4.",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1687,
+        "o200k_base": 1669
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " connector M4",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "coverage_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 422,
+      "prompt_tokens": {
+        "cl100k_base": 316,
+        "o200k_base": 316
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 422,
+      "selected_ids": [
+        "r13",
+        "r15",
+        "r14",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " connector M4",
+      "answerable": true,
+      "correct": false,
+      "gold": "K7",
+      "id": "q07",
+      "mode": "bm25_top5",
+      "model_output_tokens": 4,
+      "model_prompt_tokens": 422,
+      "prompt_tokens": {
+        "cl100k_base": 316,
+        "o200k_base": 316
+      },
+      "required_ids": [
+        "r13"
+      ],
+      "runtime_prompt_evaluated": 422,
+      "selected_ids": [
+        "r13",
+        "r15",
+        "r14",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "full",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 2327,
+      "prompt_tokens": {
+        "cl100k_base": 1686,
+        "o200k_base": 1668
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 2327,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 512,
+      "prompt_tokens": {
+        "cl100k_base": 374,
+        "o200k_base": 373
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 512,
+      "selected_ids": [
+        "r16",
+        "r15",
+        "r14",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "35",
+      "id": "q08",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 512,
+      "prompt_tokens": {
+        "cl100k_base": 374,
+        "o200k_base": 373
+      },
+      "required_ids": [
+        "r16"
+      ],
+      "runtime_prompt_evaluated": 512,
+      "selected_ids": [
+        "r16",
+        "r15",
+        "r14",
+        "r17",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Oak festival begins on April 19.",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "full",
+      "model_output_tokens": 11,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 513,
+      "prompt_tokens": {
+        "cl100k_base": 365,
+        "o200k_base": 360
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 513,
+      "selected_ids": [
+        "r17",
+        "r19",
+        "r18",
+        "r20",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "April 19",
+      "id": "q09",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 513,
+      "prompt_tokens": {
+        "cl100k_base": 365,
+        "o200k_base": 360
+      },
+      "required_ids": [
+        "r17"
+      ],
+      "runtime_prompt_evaluated": 513,
+      "selected_ids": [
+        "r17",
+        "r19",
+        "r18",
+        "r20",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The Cedar festival food booth is located in sector H.",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Sector H",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "coverage_top5",
+      "model_output_tokens": 3,
+      "model_prompt_tokens": 501,
+      "prompt_tokens": {
+        "cl100k_base": 360,
+        "o200k_base": 355
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 501,
+      "selected_ids": [
+        "r20",
+        "r19",
+        "r18",
+        "r17",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Sector H",
+      "answerable": true,
+      "correct": false,
+      "gold": "H",
+      "id": "q10",
+      "mode": "bm25_top5",
+      "model_output_tokens": 3,
+      "model_prompt_tokens": 501,
+      "prompt_tokens": {
+        "cl100k_base": 360,
+        "o200k_base": 355
+      },
+      "required_ids": [
+        "r20"
+      ],
+      "runtime_prompt_evaluated": 501,
+      "selected_ids": [
+        "r20",
+        "r19",
+        "r18",
+        "r17",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " Quartz warehouse inventory review is reviewed on the weekday of May 23",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The question is about the weekday on which the warehouse inventory review takes place.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 509,
+      "prompt_tokens": {
+        "cl100k_base": 364,
+        "o200k_base": 361
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 509,
+      "selected_ids": [
+        "r21",
+        "r23",
+        "r22",
+        "r24",
+        "r17"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " The question is about the weekday on which the warehouse inventory review takes place.",
+      "answerable": true,
+      "correct": false,
+      "gold": "Tuesday",
+      "id": "q11",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 509,
+      "prompt_tokens": {
+        "cl100k_base": 364,
+        "o200k_base": 361
+      },
+      "required_ids": [
+        "r21"
+      ],
+      "runtime_prompt_evaluated": 509,
+      "selected_ids": [
+        "r21",
+        "r23",
+        "r22",
+        "r24",
+        "r17"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "full",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1684,
+        "o200k_base": 1666
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 506,
+      "prompt_tokens": {
+        "cl100k_base": 363,
+        "o200k_base": 362
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 506,
+      "selected_ids": [
+        "r24",
+        "r23",
+        "r22",
+        "r21",
+        "r15"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "619",
+      "id": "q12",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 506,
+      "prompt_tokens": {
+        "cl100k_base": 363,
+        "o200k_base": 362
+      },
+      "required_ids": [
+        "r24"
+      ],
+      "runtime_prompt_evaluated": 506,
+      "selected_ids": [
+        "r24",
+        "r23",
+        "r22",
+        "r21",
+        "r15"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Alder library is located at 08:40 on Thursday.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1687,
+        "o200k_base": 1668
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 531,
+      "prompt_tokens": {
+        "cl100k_base": 381,
+        "o200k_base": 379
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 531,
+      "selected_ids": [
+        "r01",
+        "r03",
+        "r07",
+        "r08",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q13",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 531,
+      "prompt_tokens": {
+        "cl100k_base": 381,
+        "o200k_base": 379
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 531,
+      "selected_ids": [
+        "r01",
+        "r03",
+        "r07",
+        "r08",
+        "r02"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Copper shuttle is driven by the Birch library.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "full",
+      "model_output_tokens": 12,
+      "model_prompt_tokens": 2323,
+      "prompt_tokens": {
+        "cl100k_base": 1682,
+        "o200k_base": 1664
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2323,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Silver shuttle.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "coverage_top5",
+      "model_output_tokens": 5,
+      "model_prompt_tokens": 430,
+      "prompt_tokens": {
+        "cl100k_base": 312,
+        "o200k_base": 311
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 430,
+      "selected_ids": [
+        "r05",
+        "r07",
+        "r06",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Silver shuttle.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q14",
+      "mode": "bm25_top5",
+      "model_output_tokens": 5,
+      "model_prompt_tokens": 430,
+      "prompt_tokens": {
+        "cl100k_base": 312,
+        "o200k_base": 311
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 430,
+      "selected_ids": [
+        "r05",
+        "r07",
+        "r06",
+        "r08"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Marigold device is a device that supports 128 samples per",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2326,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2326,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Marigold device is a 256-sample device.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 420,
+      "prompt_tokens": {
+        "cl100k_base": 314,
+        "o200k_base": 314
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 420,
+      "selected_ids": [
+        "r16",
+        "r14",
+        "r15",
+        "r13"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The Marigold device is a 256-sample device.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q15",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 420,
+      "prompt_tokens": {
+        "cl100k_base": 314,
+        "o200k_base": 314
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 420,
+      "selected_ids": [
+        "r16",
+        "r14",
+        "r15",
+        "r13"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "full",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1687,
+        "o200k_base": 1669
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 413,
+      "prompt_tokens": {
+        "cl100k_base": 296,
+        "o200k_base": 292
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 413,
+      "selected_ids": [
+        "r19",
+        "r17",
+        "r20",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": "",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q16",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 413,
+      "prompt_tokens": {
+        "cl100k_base": 296,
+        "o200k_base": 292
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 413,
+      "selected_ids": [
+        "r19",
+        "r17",
+        "r20",
+        "r18"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "full",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1685,
+        "o200k_base": 1667
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 413,
+      "prompt_tokens": {
+        "cl100k_base": 296,
+        "o200k_base": 294
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 413,
+      "selected_ids": [
+        "r22",
+        "r24",
+        "r21",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "Friday",
+      "id": "q17",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 413,
+      "prompt_tokens": {
+        "cl100k_base": 296,
+        "o200k_base": 294
+      },
+      "required_ids": [
+        "r22"
+      ],
+      "runtime_prompt_evaluated": 413,
+      "selected_ids": [
+        "r22",
+        "r24",
+        "r21",
+        "r23"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " 14:25",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "full",
+      "model_output_tokens": 7,
+      "model_prompt_tokens": 2328,
+      "prompt_tokens": {
+        "cl100k_base": 1687,
+        "o200k_base": 1669
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 2328,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 435,
+      "prompt_tokens": {
+        "cl100k_base": 317,
+        "o200k_base": 316
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 435,
+      "selected_ids": [
+        "r06",
+        "r08",
+        "r05",
+        "r07"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "16:10",
+      "id": "q18",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 435,
+      "prompt_tokens": {
+        "cl100k_base": 317,
+        "o200k_base": 316
+      },
+      "required_ids": [
+        "r06"
+      ],
+      "runtime_prompt_evaluated": 435,
+      "selected_ids": [
+        "r06",
+        "r08",
+        "r05",
+        "r07"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": " 3",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "full",
+      "model_output_tokens": 3,
+      "model_prompt_tokens": 2325,
+      "prompt_tokens": {
+        "cl100k_base": 1684,
+        "o200k_base": 1666
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 2325,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "coverage_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 508,
+      "prompt_tokens": {
+        "cl100k_base": 365,
+        "o200k_base": 363
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 508,
+      "selected_ids": [
+        "r18",
+        "r20",
+        "r17",
+        "r15",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": true,
+      "answer": "",
+      "answerable": true,
+      "correct": false,
+      "gold": "5",
+      "id": "q19",
+      "mode": "bm25_top5",
+      "model_output_tokens": 1,
+      "model_prompt_tokens": 508,
+      "prompt_tokens": {
+        "cl100k_base": 365,
+        "o200k_base": 363
+      },
+      "required_ids": [
+        "r18"
+      ],
+      "runtime_prompt_evaluated": 508,
+      "selected_ids": [
+        "r18",
+        "r20",
+        "r17",
+        "r15",
+        "r16"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "full",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 2330,
+      "prompt_tokens": {
+        "cl100k_base": 1689,
+        "o200k_base": 1671
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 2330,
+      "selected_ids": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10",
+        "r11",
+        "r12",
+        "r13",
+        "r14",
+        "r15",
+        "r16",
+        "r17",
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "coverage_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 424,
+      "prompt_tokens": {
+        "cl100k_base": 318,
+        "o200k_base": 318
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 424,
+      "selected_ids": [
+        "r15",
+        "r13",
+        "r16",
+        "r14"
+      ]
+    },
+    {
+      "all_gold_present": null,
+      "answer": " The lowest temperature allowed for Heliotrope device is 21 days.",
+      "answerable": false,
+      "correct": false,
+      "gold": "UNKNOWN",
+      "id": "q20",
+      "mode": "bm25_top5",
+      "model_output_tokens": 16,
+      "model_prompt_tokens": 424,
+      "prompt_tokens": {
+        "cl100k_base": 318,
+        "o200k_base": 318
+      },
+      "required_ids": [],
+      "runtime_prompt_evaluated": 424,
+      "selected_ids": [
+        "r15",
+        "r13",
+        "r16",
+        "r14"
+      ]
+    }
+  ],
+  "schema": "ergon/synthetic-context-qa/1",
+  "summary": {
+    "bm25_top5": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 9410,
+      "model_output_tokens_total": 96,
+      "prompt_tokens_total": {
+        "cl100k_base": 6874,
+        "o200k_base": 6818
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    },
+    "coverage_top5": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 9410,
+      "model_output_tokens_total": 96,
+      "prompt_tokens_total": {
+        "cl100k_base": 6874,
+        "o200k_base": 6818
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    },
+    "full": {
+      "all_gold_present": 15,
+      "answerable_correct": 0,
+      "answerable_count": 15,
+      "correct": 0,
+      "model_input_tokens_total": 46544,
+      "model_output_tokens_total": 187,
+      "prompt_tokens_total": {
+        "cl100k_base": 33718,
+        "o200k_base": 33355
+      },
+      "responses": 20,
+      "unknown_correct": 0
+    }
+  }
+}
