@@ -100,8 +100,10 @@ Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root`
 
 - [@danielfullsite](https://github.com/danielfullsite) — External technical review of ERGON v0.6.0, highlighting per-query retrieval and abstention trade-offs using Memora Checks 0.1.8. [Original review](https://github.com/engel214/ergon-context-efficiency/issues/7#issuecomment-8047484662). Analysis of published results, not an independent benchmark reproduction.
 
+- [Daniel Ramonfaur (@danielfullsite)](https://github.com/engel214/ergon-context-efficiency/pull/12) contributed the [optional paired report](benchmarks/memora-paired-report.md) for the saved challenge.
+
 ## Status
 
-Public standalone project v0.6.0 under active development. No external adoption, stars, code contributions or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.
+Public standalone project v0.6.0 under active development. No external adoption, stars or production use asserted. Roadmap: independent difficult retrieval fixtures, opt-in real-world task quality and token measurement, and storage for larger corpora. Contributions to accuracy, safety and reproducibility are welcome.
 
 [Português](docs/README-pt-BR.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · MIT license (LICENSE).
