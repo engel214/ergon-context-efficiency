@@ -17,6 +17,17 @@ class PairedReportTests(unittest.TestCase):
     def run_report(self, *args):
         return subprocess.run([sys.executable, str(SCRIPT), *map(str, args)], capture_output=True, text=True)
 
+    def test_no_negative_queries(self):
+        data = json.loads(FIXTURE.read_text())
+        data["rows"] = [row for row in data["rows"] if row["expected"]]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "answerable.json"
+            path.write_text(json.dumps(data))
+            result = self.run_report(path)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("correct abstentions (0 negative queries): N/A", result.stdout)
+            self.assertNotIn("0/0", result.stdout)
+
     def test_published_snapshot_and_cli_exit(self):
         with tempfile.TemporaryDirectory() as tmp:
             r = self.run_report(FIXTURE, "--jsonl-dir", tmp)

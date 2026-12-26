@@ -48,6 +48,9 @@ def inputs(data, name):
         if not isinstance(expected, list):
             raise ValueError("expected must be a list")
         label(row["id"])
+        if name not in row["methods"]:
+            known = sorted(m for m in row["methods"] if re.fullmatch(r"[A-Za-z0-9_.:-]{1,128}", m) and m != "full_corpus")
+            raise ValueError(f"unknown method {name}; available: {', '.join(known)}")
         sources = row["methods"][name]["retrieved"]
         for ids in (expected, sources):
             if not isinstance(ids, list) or len(ids) > 4096:
@@ -121,7 +124,9 @@ def main():
         negatives = [row for row in data["rows"] if not row["expected"]]
         abstained = lambda name: sum(not any(s is not None for s in r["methods"][name]["retrieved"][:k]) for r in negatives)
         print(f"recall@{k} ({result['scored']} answerable queries): {result['recall_before']} -> {result['recall_after']}")
-        print(f"correct abstentions ({len(negatives)} negative queries): {abstained(args.before)}/{len(negatives)} -> {abstained(args.after)}/{len(negatives)}")
+        count = len(negatives)
+        rates = f"{abstained(args.before)}/{count} -> {abstained(args.after)}/{count}" if count else "N/A"
+        print(f"correct abstentions ({count} negative queries): {rates}")
         print(f"\n| Query | Change | {args.before} | {args.after} |\n| --- | --- | --- | --- |")
         for row in data["rows"]:
             if row["id"] in changed:
