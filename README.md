@@ -1,6 +1,6 @@
 # ERGON Context Efficiency
 
-![ERGON — select, verify, budget](docs/assets/ergon-banner.svg)
+![ERGON. Context Efficiency. Select intact records. Verify provenance. Respect the budget.](docs/assets/ergon-banner.svg)
 
 [![Offline CI](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml/badge.svg)](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml) [![macOS](https://github.com/engel214/ergon-context-efficiency/actions/workflows/macos.yml/badge.svg)](https://github.com/engel214/ergon-context-efficiency/actions/workflows/macos.yml) · **Python 3.10+** · **MIT** · **No runtime dependencies** · [Português](docs/README-pt-BR.md)
 
