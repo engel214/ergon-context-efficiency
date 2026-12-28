@@ -18,6 +18,16 @@ canonical JSON array string per selection, first with full records, then with
 whole texts in the same order. Keep the template fixed and preserve group
 boundaries. Never mix tenants or unrelated requests.
 
+`pack` first renders placeholders to learn the template, then requires both
+prompts to hold every array string once, unchanged and in order. A dropped,
+cut, changed, repeated or reordered passage raises InputError. So does a
+template that varies with the content of a group. If the renderer escapes its
+input, pass `decode=` with a trusted function that undoes exactly that
+escaping and keeps the boundaries between groups; without it, an escaping
+renderer is refused. The check is only as faithful as that function and covers
+the rendered prompt only, not later truncation by a runtime. Daniel Ramonfaur
+identified the missing check and suggested the dropped-passage test.
+
 Only a strictly smaller prompt saving at least `reserve` units (default zero)
 sets `compact` to true. Then `provenance[group][position]` holds the local
 (id, source, sha256) tuple. Otherwise `prompt` contains the original records
