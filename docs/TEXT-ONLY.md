@@ -53,9 +53,15 @@ The second command prints both prompts and byte counts for seven synthetic
 challenge items at coverage 0.5, top three, 20,000 bytes per selection.
 It performs no inference.
 
-In one earlier local round on these seven development items (synthetic
-documents, Qwen2.5 3B), the original retrieval arms recorded 631 input and
-14 output tokens with records, 317 input and 28 output tokens with text.
+One earlier local round on these seven development items (synthetic
+documents, Qwen2.5 3B) recorded these tokens for the original retrieval arms:
+
+| Prompt | Input | Output | Total |
+| --- | ---: | ---: | ---: |
+| Records | 631 | 14 | 645 |
+| Text | 317 | 28 | 345 |
+
+Output often costs more than input, so read both columns, not only the total.
 Both answered UNKNOWN throughout. Only the unanswerable control was correct
 by manual review (1/7 each). This provides no evidence of improved accuracy,
 general savings or provider pricing.
