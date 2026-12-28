@@ -88,6 +88,8 @@ The default remains coverage-first for compatibility; the new mode is opt-in. Se
 
 Use ERGON as a deterministic pre-retrieval step, not as a model router or agent that executes input. Use `select_with_required` to reserve must-have IDs atomically and retrieve optional lexical candidates within one array budget. Enforce the full prompt budget separately and pass selected text as untrusted data only. See the [integration contract and worked example](docs/INTEGRATION.md).
 
+For optional [text-only prompts](docs/TEXT-ONLY.md), compare both formats after selection and keep the source map locally.
+
 ## How we maintain evidence
 
 CI checks the original 18-case and expanded 32-case fixtures against the committed byte snapshots, ignoring environment-dependent timing. Changes to expected outputs require an explicit reviewed baseline update and a documented reason. See [maintenance policy](docs/MAINTENANCE.md) and [benchmark methodology](docs/BENCHMARK.md).
