@@ -370,3 +370,5 @@ def load_jsonl(path, *, root=None):
         except (ValueError, TypeError, RecursionError, UnicodeError) as exc:
             raise InputError(f'invalid record at line {number}') from exc
     return Index(records)
+
+# Synthetic CI-only path-filter probe for PR #19; no behavioral change. Do not merge.
