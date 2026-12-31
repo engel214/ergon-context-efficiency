@@ -112,7 +112,7 @@ Use `load_jsonl('records.jsonl', root='/trusted/directory')` or the CLI `--root`
 
 - [Daniel Ramonfaur (@danielfullsite)](https://github.com/engel214/ergon-context-efficiency/pull/12) contributed the [optional paired report](benchmarks/memora-paired-report.md) for the saved challenge.
 
-- Daniel Ramonfaur also contributed the [optional cross-commit report](benchmarks/memora-cross-commit.md), run by hand to compare two reviewed revisions ([PR #16](https://github.com/engel214/ergon-context-efficiency/pull/16)).
+- Daniel Ramonfaur also contributed the [optional cross-commit observer](benchmarks/memora-cross-commit.md): manual comparison of two reviewed revisions ([PR #16](https://github.com/engel214/ergon-context-efficiency/pull/16)) and automatic informational reports for both retrieval coverage methods on eligible same-repository pull requests ([PR #19](https://github.com/engel214/ergon-context-efficiency/pull/19)). Fork pull requests do not run the observer automatically.
 
 ## Status
 
