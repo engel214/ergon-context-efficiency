@@ -48,4 +48,4 @@ Auditoria de leitura POSIX estável, raiz confiável opcional, validação da co
 
 - [Daniel Ramonfaur (@danielfullsite)](https://github.com/engel214/ergon-context-efficiency/pull/12) contribuiu com o [relatório pareado opcional](../benchmarks/memora-paired-report.md).
 
-- Daniel Ramonfaur também contribuiu com o [relatório opcional entre commits](../benchmarks/memora-cross-commit.md), executado manualmente para comparar duas revisões conferidas ([PR #16](https://github.com/engel214/ergon-context-efficiency/pull/16)).
+- Daniel Ramonfaur também contribuiu com o [observador opcional entre commits](../benchmarks/memora-cross-commit.md): comparação manual de duas revisões conferidas ([PR #16](https://github.com/engel214/ergon-context-efficiency/pull/16)) e relatórios informativos automáticos dos dois métodos de cobertura da recuperação em pull requests elegíveis do próprio repositório ([PR #19](https://github.com/engel214/ergon-context-efficiency/pull/19)). O observador não é executado automaticamente em pull requests de forks.
