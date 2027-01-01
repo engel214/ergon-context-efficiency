@@ -1,6 +1,8 @@
 # ERGON Context Efficiency
 
-![ERGON. Context Efficiency. Select intact records. Verify provenance. Respect the budget.](docs/assets/ergon-banner.svg)
+![ERGON. Context Efficiency. Select whole records within a byte budget. Five prism-like records fan out around a gold selected record.](docs/assets/ergon-banner.svg)
+
+[Visual identity / Identidade visual](docs/BRAND.md)
 
 [![Offline CI](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml/badge.svg)](https://github.com/engel214/ergon-context-efficiency/actions/workflows/tests.yml) [![macOS](https://github.com/engel214/ergon-context-efficiency/actions/workflows/macos.yml/badge.svg)](https://github.com/engel214/ergon-context-efficiency/actions/workflows/macos.yml) · **Python 3.10+** · **Apache 2.0** · **No runtime dependencies** · [Português](docs/README-pt-BR.md)
 
