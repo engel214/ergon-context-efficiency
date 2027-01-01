@@ -1,5 +1,9 @@
 # ERGON Context Efficiency
 
+![ERGON. Selecione registros inteiros dentro de um orçamento de bytes. Cinco prismas representam registros e seleção contextual.](assets/ergon-banner.svg)
+
+[Identidade visual](BRAND.md)
+
 Selecionador determinístico de registros locais para sistemas de IA e programação. Recupera registros intactos, com proveniência SHA-256 e limite explícito de bytes. Não usa modelos, não lê histórico ou configurações automaticamente, não envolve cobranças.
 
 ```sh
