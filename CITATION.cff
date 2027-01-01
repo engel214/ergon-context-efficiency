@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: ERGON Context Efficiency
+message: Cite this software using the metadata below. Record the exact release tag or commit
+  used. Current development is Apache-2.0; earlier tagged releases retain MIT. Credit Daniel
+  Ramonfaur for the optional paired report and cross-commit observer; see NOTICE and LICENSES/README.md
+  for MIT-licensed contributions.
+type: software
+authors:
+- given-names: Yan
+  family-names: Engel
+  orcid: https://orcid.org/0009-0009-3041-4064
+repository-code: https://github.com/engel214/ergon-context-efficiency
+license: Apache-2.0
